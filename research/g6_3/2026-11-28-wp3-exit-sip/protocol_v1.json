@@ -1,0 +1,22 @@
+{
+  "id": "G6.3-WP3-EXIT-SIP-2026-11-28",
+  "parent_commit": "172caefa0db9b5a159e8bca7bdd71fa19e33217c",
+  "base_exit_horizons": [120, 122],
+  "scenario_ids": [
+    "reference",
+    "low_growth_high_inflation",
+    "early_equity_shock",
+    "late_equity_shock",
+    "joint_shock_october",
+    "cost_and_tax_stress"
+  ],
+  "scenario_comparison": "Use each original forward path and absolute shock month at both exits. Reuse all three funding allocations and all four sovereign routes, including both SBI accrual cases. Record the October-to-December change at constant 120 funding payments and the separate change from making 122 payments at the December exit.",
+  "funding": "Keep the G3 initial contribution and dates. Change only the starting monthly SIP and retain the 10% step after each 12 payments. Scale the frozen contribution amounts to nine decimal places, with the original rounding convention. At zero SIP, retain the initial contribution and omit unfunded events.",
+  "target_real_after_tax_inr": "9000000",
+  "base_sip_inr": 25000,
+  "bracket_step_inr": 10000,
+  "search_cap_inr": 150000,
+  "search_policy": "Search from the original SIP. If it passes, bracket below it using zero. Otherwise sample at the registered step until the first passing anchor or cap. Bisect the resulting bracket in whole rupees and verify the crossing and predecessor. Independently revalue both sides. Store tested-level ordering diagnostics. The adjacent crossing is local because lot rounding and tax thresholds can cause discontinuities; it does not certify every untested lower SIP.",
+  "acceptance": "The search compares unrounded settled after-tax cash against the exact nominalized floor. Report the whole-rupee crossing, failed predecessor, after-tax real value, extra SIP, and the drawdown at original funding. Preserve the evidence deferrals and NO_GO. No probabilities or execution scenario is authorized.",
+  "evidence": {"live_quote": "DEFERRED", "paid_silver_history": "DEFERRED", "rbi_tbill_payment_timing": "OPEN", "investment_authorization": "NO_GO"}
+}

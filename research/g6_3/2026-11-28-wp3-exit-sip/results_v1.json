@@ -1,0 +1,4941 @@
+{
+  "id": "G6.3-WP3-EXIT-SIP-2026-11-28",
+  "protocol_commit": "e635152f7388e9a45fad120d3780d4f909ad4223",
+  "status": "DETERMINISTIC_FEASIBILITY_ONLY",
+  "base_starting_sip": 25000,
+  "floor_real_inr": "9000000",
+  "probability_qualified": false,
+  "executable_allocation": false,
+  "live_quote": "DEFERRED",
+  "paid_silver_history": "DEFERRED",
+  "rbi_tbill_payment_timing": "OPEN",
+  "investment_authorization": "NO_GO",
+  "sources": [
+    {
+      "path": "research/g6_3/2026-11-28-wp3-exit-sip/protocol_v1.json",
+      "sha256_normalized": "f8e7f6ef4caf6c4d9b8502774be743fc2bf15bd34b5ab9b504e0689af041789d"
+    },
+    {
+      "path": "research/g6_3/2026-11-27-wp3-allocation-stress/protocol_v1.json",
+      "sha256_normalized": "50b944c892b097032ab5ca3222e74486d9b9015b2d49abf16932f2b5515cc1b0"
+    },
+    {
+      "path": "research/stage512/2026-11-04/g3_outcome_contract_v1.json",
+      "sha256_normalized": "9723efd8e5c29b06c78fe813a6d4649e12f5be73cf066ddd4aa4ea607bb75873"
+    },
+    {
+      "path": "decision/g6_3_wp3_exit_sip.py",
+      "sha256_normalized": "d6d625ab7ae5035be69e1b1abafbe504807bca9bc4898b08b1189f804ac99acf"
+    },
+    {
+      "path": "decision/g6_3_wp3_allocation_stress.py",
+      "sha256_normalized": "417778ddeac67d45b3741a0f40ec63f5c1f365d554fd243012c7ad11707d4501"
+    },
+    {
+      "path": "decision/g6_3_wp2_dated.py",
+      "sha256_normalized": "680ca4d8e3eb8b34611a4dfc2beda109dce9ad181bb753b8df06b46daa74cd9b"
+    },
+    {
+      "path": "decision/audit_g6_3_wp3_exit_sip.py",
+      "sha256_normalized": "1c0bca652549c65e3e4f26b85995e20da806e4ae3d059afc5f6ed30b181c383a"
+    }
+  ],
+  "results": [
+    {
+      "scenario": "reference",
+      "route": "lic",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13020153.53",
+          "base_after_tax_real": "7270385.73",
+          "base_real_shortfall": "1729614.27",
+          "base_monthly_max_drawdown": {
+            "percent": "8.5078",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37967,
+            "increase_over_base_sip": 12967,
+            "preceding_sip": 37966,
+            "cash_at_crossing": "16117652.6824064201553622688077747702285951",
+            "cash_at_preceding_sip": "16117415.3657487574250491068718909210514665",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000013.07",
+            "total_contributed": "11461154.40"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13268605.44",
+          "base_after_tax_real": "7337514.68",
+          "base_real_shortfall": "1662485.32",
+          "base_monthly_max_drawdown": {
+            "percent": "8.5826",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37214,
+            "increase_over_base_sip": 12214,
+            "preceding_sip": 37213,
+            "cash_at_crossing": "16275149.1161113081408677151968846291329883",
+            "cash_at_preceding_sip": "16274906.0914542033351157022792990967080878",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000127.86",
+            "total_contributed": "11510190.89"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7265725.78",
+        "exit_timing_effect_at_120_payments": "-4659.94",
+        "two_additional_payments_effect_at_december_exit": "71788.90",
+        "total_october_to_december_effect": "67128.95"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "lic",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13855192.71",
+          "base_after_tax_real": "7736667.24",
+          "base_real_shortfall": "1263332.76",
+          "base_monthly_max_drawdown": {
+            "percent": "6.7580",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34115,
+            "increase_over_base_sip": 9115,
+            "preceding_sip": 34114,
+            "cash_at_crossing": "16117859.7720855684488807746731057247141403",
+            "cash_at_preceding_sip": "16117609.1972455147295244459565937603716087",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000128.71",
+            "total_contributed": "10724462.88"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14130045.51",
+          "base_after_tax_real": "7813889.47",
+          "base_real_shortfall": "1186110.53",
+          "base_monthly_max_drawdown": {
+            "percent": "6.8169",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33381,
+            "increase_over_base_sip": 8381,
+            "preceding_sip": 33380,
+            "cash_at_crossing": "16275099.7448769891909416438657542507100870",
+            "cash_at_preceding_sip": "16274844.0105823243292192479062574408163187",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000100.56",
+            "total_contributed": "10757249.48"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7742058.61",
+        "exit_timing_effect_at_120_payments": "5391.36",
+        "two_additional_payments_effect_at_december_exit": "71830.87",
+        "total_october_to_december_effect": "77222.23"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "lic",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14266003.06",
+          "base_after_tax_real": "7966061.60",
+          "base_real_shortfall": "1033938.40",
+          "base_monthly_max_drawdown": {
+            "percent": "6.2704",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32324,
+            "increase_over_base_sip": 7324,
+            "preceding_sip": 32323,
+            "cash_at_crossing": "16117665.2822137876289798048617556347116916",
+            "cash_at_preceding_sip": "16117413.7123701403712541608188704471688080",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000020.11",
+            "total_contributed": "10381935.75"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14553981.80",
+          "base_after_tax_real": "8048325.47",
+          "base_real_shortfall": "951674.53",
+          "base_monthly_max_drawdown": {
+            "percent": "6.3253",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 31650,
+            "increase_over_base_sip": 6650,
+            "preceding_sip": 31649,
+            "cash_at_crossing": "16274934.6833769199729450540295537250378035",
+            "cash_at_preceding_sip": "16274724.8163389066728358068329994977899889",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000009.28",
+            "total_contributed": "10417217.76"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7976475.19",
+        "exit_timing_effect_at_120_payments": "10413.59",
+        "two_additional_payments_effect_at_december_exit": "71850.28",
+        "total_october_to_december_effect": "82263.87"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "bond",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13141813.11",
+          "base_after_tax_real": "7338319.80",
+          "base_real_shortfall": "1661680.20",
+          "base_monthly_max_drawdown": {
+            "percent": "3.6929",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37355,
+            "increase_over_base_sip": 12355,
+            "preceding_sip": 37354,
+            "cash_at_crossing": "16117836.6762857487138904532839463516571039",
+            "cash_at_preceding_sip": "16117604.6620551994292261215691239643192265",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000115.82",
+            "total_contributed": "11344109.95"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13373470.29",
+          "base_after_tax_real": "7395504.75",
+          "base_real_shortfall": "1604495.25",
+          "base_monthly_max_drawdown": {
+            "percent": "3.8107",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 36706,
+            "increase_over_base_sip": 11706,
+            "preceding_sip": 36705,
+            "cash_at_crossing": "16275067.5787647598550464611467147952507829",
+            "cash_at_preceding_sip": "16274815.5270112817087699457386305222965161",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000082.77",
+            "total_contributed": "11410401.11"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7323689.32",
+        "exit_timing_effect_at_120_payments": "-14630.48",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "57184.95"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "bond",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13903610.52",
+          "base_after_tax_real": "7763703.49",
+          "base_real_shortfall": "1236296.51",
+          "base_monthly_max_drawdown": {
+            "percent": "4.9343",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33891,
+            "increase_over_base_sip": 8891,
+            "preceding_sip": 33890,
+            "cash_at_crossing": "16117733.0561150162211543568489396724350877",
+            "cash_at_preceding_sip": "16117488.0048090682877824835820754182938731",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000057.95",
+            "total_contributed": "10681623.09"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14171744.90",
+          "base_after_tax_real": "7836949.16",
+          "base_real_shortfall": "1163050.84",
+          "base_monthly_max_drawdown": {
+            "percent": "5.0106",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33196,
+            "increase_over_base_sip": 8196,
+            "preceding_sip": 33195,
+            "cash_at_crossing": "16275017.0108761664647144861834482541305080",
+            "cash_at_preceding_sip": "16274785.4056497163960580626602100939705744",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000054.81",
+            "total_contributed": "10720908.71"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7765106.57",
+        "exit_timing_effect_at_120_payments": "1403.08",
+        "two_additional_payments_effect_at_december_exit": "71842.59",
+        "total_october_to_december_effect": "73245.67"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "bond",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14289947.50",
+          "base_after_tax_real": "7979432.05",
+          "base_real_shortfall": "1020567.95",
+          "base_monthly_max_drawdown": {
+            "percent": "5.3844",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32218,
+            "increase_over_base_sip": 7218,
+            "preceding_sip": 32217,
+            "cash_at_crossing": "16117720.7983061601153935105572297540032204",
+            "cash_at_preceding_sip": "16117469.2284625128576678665143445664603368",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000051.11",
+            "total_contributed": "10361663.35"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14574576.25",
+          "base_after_tax_real": "8059714.16",
+          "base_real_shortfall": "940285.84",
+          "base_monthly_max_drawdown": {
+            "percent": "5.4479",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 31513,
+            "increase_over_base_sip": 6513,
+            "preceding_sip": 31512,
+            "cash_at_crossing": "16275046.8186461513760636655491577528998801",
+            "cash_at_preceding_sip": "16274788.4272935788989965396428601994086999",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000071.29",
+            "total_contributed": "10390305.95"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7987855.26",
+        "exit_timing_effect_at_120_payments": "8423.21",
+        "two_additional_payments_effect_at_december_exit": "71858.91",
+        "total_october_to_december_effect": "80282.12"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "accrual_in_net_receivables",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13071927.20",
+          "base_after_tax_real": "7299295.87",
+          "base_real_shortfall": "1700704.13",
+          "base_monthly_max_drawdown": {
+            "percent": "8.6190",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37727,
+            "increase_over_base_sip": 12727,
+            "preceding_sip": 37726,
+            "cash_at_crossing": "16117707.9796119708144552902907351936813082",
+            "cash_at_preceding_sip": "16117465.3583169409543516303304921401913455",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000043.95",
+            "total_contributed": "11415254.62"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13306421.62",
+          "base_after_tax_real": "7358426.96",
+          "base_real_shortfall": "1641573.04",
+          "base_monthly_max_drawdown": {
+            "percent": "8.6536",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37051,
+            "increase_over_base_sip": 12051,
+            "preceding_sip": 37050,
+            "cash_at_crossing": "16275111.0703035917816299854365051278427651",
+            "cash_at_preceding_sip": "16274860.9874255975295269908730745567850145",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000106.83",
+            "total_contributed": "11478171.73"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7286611.53",
+        "exit_timing_effect_at_120_payments": "-12684.34",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "59131.09"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "accrual_in_net_receivables",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13876000.22",
+          "base_after_tax_real": "7748286.05",
+          "base_real_shortfall": "1251713.95",
+          "base_monthly_max_drawdown": {
+            "percent": "6.8051",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34024,
+            "increase_over_base_sip": 9024,
+            "preceding_sip": 34023,
+            "cash_at_crossing": "16117687.5414287456625148116594763038685758",
+            "cash_at_preceding_sip": "16117448.2472970054989672070944437832665269",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000032.54",
+            "total_contributed": "10707059.22"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14145268.04",
+          "base_after_tax_real": "7822307.50",
+          "base_real_shortfall": "1177692.50",
+          "base_monthly_max_drawdown": {
+            "percent": "6.8476",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33319,
+            "increase_over_base_sip": 8319,
+            "preceding_sip": 33318,
+            "cash_at_crossing": "16275041.1685133768479589798067912594634243",
+            "cash_at_preceding_sip": "16274783.8510741093764625720920170041461003",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000068.17",
+            "total_contributed": "10745070.41"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7750464.91",
+        "exit_timing_effect_at_120_payments": "2178.86",
+        "two_additional_payments_effect_at_december_exit": "71842.59",
+        "total_october_to_december_effect": "74021.45"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "accrual_in_net_receivables",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14276493.75",
+          "base_after_tax_real": "7971919.54",
+          "base_real_shortfall": "1028080.46",
+          "base_monthly_max_drawdown": {
+            "percent": "6.2947",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32280,
+            "increase_over_base_sip": 7280,
+            "preceding_sip": 32279,
+            "cash_at_crossing": "16117694.4352303210029527330138482761319318",
+            "cash_at_preceding_sip": "16117450.7439737776301392233218789553586304",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000036.39",
+            "total_contributed": "10373520.79"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14561691.79",
+          "base_after_tax_real": "8052589.08",
+          "base_real_shortfall": "947410.92",
+          "base_monthly_max_drawdown": {
+            "percent": "6.3413",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 31641,
+            "increase_over_base_sip": 6641,
+            "preceding_sip": 31640,
+            "cash_at_crossing": "16274973.1008869969871927497896318985235709",
+            "cash_at_preceding_sip": "16274769.9384545345613406811942808721296523",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000030.53",
+            "total_contributed": "10415449.83"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7980730.18",
+        "exit_timing_effect_at_120_payments": "8810.63",
+        "two_additional_payments_effect_at_december_exit": "71858.91",
+        "total_october_to_december_effect": "80669.54"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "market_value_includes_accrual",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13129694.26",
+          "base_after_tax_real": "7331552.70",
+          "base_real_shortfall": "1668447.30",
+          "base_monthly_max_drawdown": {
+            "percent": "8.7749",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37454,
+            "increase_over_base_sip": 12454,
+            "preceding_sip": 37453,
+            "cash_at_crossing": "16117833.8935894791754845108344930856416693",
+            "cash_at_preceding_sip": "16117611.8432766628812780514972856626357620",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000114.26",
+            "total_contributed": "11363043.61"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13364567.11",
+          "base_after_tax_real": "7390581.31",
+          "base_real_shortfall": "1609418.69",
+          "base_monthly_max_drawdown": {
+            "percent": "8.8076",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 36785,
+            "increase_over_base_sip": 11785,
+            "preceding_sip": 36784,
+            "cash_at_crossing": "16275076.2965587615279491533395515948223443",
+            "cash_at_preceding_sip": "16274825.2669395880401771464908964463285015",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000087.60",
+            "total_contributed": "11425919.60"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7318765.88",
+        "exit_timing_effect_at_120_payments": "-12786.82",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "59028.61"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "market_value_includes_accrual",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13899103.05",
+          "base_after_tax_real": "7761186.55",
+          "base_real_shortfall": "1238813.45",
+          "base_monthly_max_drawdown": {
+            "percent": "6.8695",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33922,
+            "increase_over_base_sip": 8922,
+            "preceding_sip": 33921,
+            "cash_at_crossing": "16117671.2265894684793745993045124592293650",
+            "cash_at_preceding_sip": "16117405.9205268062218050864620793606376033",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000023.43",
+            "total_contributed": "10687551.81"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14168522.23",
+          "base_after_tax_real": "7835167.03",
+          "base_real_shortfall": "1164832.97",
+          "base_monthly_max_drawdown": {
+            "percent": "6.9111",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33220,
+            "increase_over_base_sip": 8220,
+            "preceding_sip": 33219,
+            "cash_at_crossing": "16275051.5139642994061075113957063258971276",
+            "cash_at_preceding_sip": "16274803.8178285602403434987668422396053670",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000073.89",
+            "total_contributed": "10725623.19"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7763329.97",
+        "exit_timing_effect_at_120_payments": "2143.43",
+        "two_additional_payments_effect_at_december_exit": "71837.06",
+        "total_october_to_december_effect": "73980.48"
+      }
+    },
+    {
+      "scenario": "reference",
+      "route": "market_value_includes_accrual",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14288045.17",
+          "base_after_tax_real": "7978369.79",
+          "base_real_shortfall": "1021630.21",
+          "base_monthly_max_drawdown": {
+            "percent": "6.3268",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32231,
+            "increase_over_base_sip": 7231,
+            "preceding_sip": 32230,
+            "cash_at_crossing": "16117798.2526795481678019908228331820590607",
+            "cash_at_preceding_sip": "16117544.3733118300850336227947797432360974",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000094.36",
+            "total_contributed": "10364149.59"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14573318.89",
+          "base_after_tax_real": "8059018.85",
+          "base_real_shortfall": "940981.15",
+          "base_monthly_max_drawdown": {
+            "percent": "6.3729",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 31645,
+            "increase_over_base_sip": 6645,
+            "preceding_sip": 31644,
+            "cash_at_crossing": "16275033.4586772950372487377127086951266912",
+            "cash_at_preceding_sip": "16274834.2352309019585084004409822296872775",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000063.91",
+            "total_contributed": "10416235.58"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7987165.47",
+        "exit_timing_effect_at_120_payments": "8795.68",
+        "two_additional_payments_effect_at_december_exit": "71853.38",
+        "total_october_to_december_effect": "80649.05"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "lic",
+      "allocation": "defensive",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "10930753.29",
+          "base_after_tax_real": "5063053.74",
+          "base_real_shortfall": "3936946.26",
+          "base_monthly_max_drawdown": {
+            "percent": "5.8814",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 64460,
+            "increase_over_base_sip": 39460,
+            "preceding_sip": 64459,
+            "cash_at_crossing": "19430366.1886368573797966986730286234799279",
+            "cash_at_preceding_sip": "19430151.5599460480380329175822719096137197",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000019.09",
+            "total_contributed": "16527916.68"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11113819.73",
+          "base_after_tax_real": "5082239.97",
+          "base_real_shortfall": "3917760.03",
+          "base_monthly_max_drawdown": {
+            "percent": "5.9342",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 63660,
+            "increase_over_base_sip": 38660,
+            "preceding_sip": 63659,
+            "cash_at_crossing": "19681160.5765633588532143440105915938421565",
+            "cash_at_preceding_sip": "19680946.5913100327954841451384384146220518",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000000.30",
+            "total_contributed": "16705152.69"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5022914.57",
+        "exit_timing_effect_at_120_payments": "-40139.17",
+        "two_additional_payments_effect_at_december_exit": "59325.39",
+        "total_october_to_december_effect": "19186.22"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "lic",
+      "allocation": "diversified",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11111406.29",
+          "base_after_tax_real": "5146731.04",
+          "base_real_shortfall": "3853268.96",
+          "base_monthly_max_drawdown": {
+            "percent": "4.3455",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 63224,
+            "increase_over_base_sip": 38224,
+            "preceding_sip": 63223,
+            "cash_at_crossing": "19430482.7506954458786942800941678357008994",
+            "cash_at_preceding_sip": "19430270.8962618766698618973258208633513024",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000073.08",
+            "total_contributed": "16291532.80"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11299270.48",
+          "base_after_tax_real": "5167044.76",
+          "base_real_shortfall": "3832955.24",
+          "base_monthly_max_drawdown": {
+            "percent": "4.3834",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 62429,
+            "increase_over_base_sip": 37429,
+            "preceding_sip": 62428,
+            "cash_at_crossing": "19681247.9641113020040680992015002358382911",
+            "cash_at_preceding_sip": "19681025.6887282873358711810917140256227007",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000040.26",
+            "total_contributed": "16463339.26"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5107702.09",
+        "exit_timing_effect_at_120_payments": "-39028.95",
+        "two_additional_payments_effect_at_december_exit": "59342.68",
+        "total_october_to_december_effect": "20313.73"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "lic",
+      "allocation": "growth",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11239584.02",
+          "base_after_tax_real": "5206102.13",
+          "base_real_shortfall": "3793897.87",
+          "base_monthly_max_drawdown": {
+            "percent": "3.8913",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 62366,
+            "increase_over_base_sip": 37366,
+            "preceding_sip": 62365,
+            "cash_at_crossing": "19430489.6050070270036396420427939229647342",
+            "cash_at_preceding_sip": "19430276.6064440521072342777611158354209009",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000076.26",
+            "total_contributed": "16127441.07"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11430953.81",
+          "base_after_tax_real": "5227262.25",
+          "base_real_shortfall": "3772737.75",
+          "base_monthly_max_drawdown": {
+            "percent": "3.9247",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61574,
+            "increase_over_base_sip": 36574,
+            "preceding_sip": 61573,
+            "cash_at_crossing": "19681192.0974231922946751208498443396161391",
+            "cash_at_preceding_sip": "19680972.5743579159701463514108630946282483",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000014.71",
+            "total_contributed": "16295385.99"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5167908.76",
+        "exit_timing_effect_at_120_payments": "-38193.36",
+        "two_additional_payments_effect_at_december_exit": "59353.49",
+        "total_october_to_december_effect": "21160.13"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "bond",
+      "allocation": "defensive",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11585792.39",
+          "base_after_tax_real": "5366463.59",
+          "base_real_shortfall": "3633536.41",
+          "base_monthly_max_drawdown": {
+            "percent": "1.6572",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 60549,
+            "increase_over_base_sip": 35549,
+            "preceding_sip": 60548,
+            "cash_at_crossing": "19430413.4815626274778024564674601530782934",
+            "cash_at_preceding_sip": "19430198.8528718181360386753767034392120862",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000041.00",
+            "total_contributed": "15779941.47"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11757683.44",
+          "base_after_tax_real": "5376672.48",
+          "base_real_shortfall": "3623327.52",
+          "base_monthly_max_drawdown": {
+            "percent": "1.7185",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 59970,
+            "increase_over_base_sip": 34970,
+            "preceding_sip": 59969,
+            "cash_at_crossing": "19681166.0368199938407541947444909554742472",
+            "cash_at_preceding_sip": "19680966.7937583809291197905681545006014200",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000002.80",
+            "total_contributed": "15980301.71"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5317332.54",
+        "exit_timing_effect_at_120_payments": "-49131.05",
+        "two_additional_payments_effect_at_december_exit": "59339.95",
+        "total_october_to_december_effect": "10208.89"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "bond",
+      "allocation": "diversified",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11344309.77",
+          "base_after_tax_real": "5254610.41",
+          "base_real_shortfall": "3745389.59",
+          "base_monthly_max_drawdown": {
+            "percent": "2.8977",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61663,
+            "increase_over_base_sip": 36663,
+            "preceding_sip": 61662,
+            "cash_at_crossing": "19430414.3030653161358552609254172726351107",
+            "cash_at_preceding_sip": "19430166.8520329207014640635570714601023388",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000041.38",
+            "total_contributed": "15992992.96"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11527293.26",
+          "base_after_tax_real": "5271317.33",
+          "base_real_shortfall": "3728682.67",
+          "base_monthly_max_drawdown": {
+            "percent": "2.9394",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 60958,
+            "increase_over_base_sip": 35958,
+            "preceding_sip": 60957,
+            "cash_at_crossing": "19681219.6902240452809712912343061856765629",
+            "cash_at_preceding_sip": "19680993.0776309171105925745911664809149307",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000027.33",
+            "total_contributed": "16174381.05"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5211966.08",
+        "exit_timing_effect_at_120_payments": "-42644.33",
+        "two_additional_payments_effect_at_december_exit": "59351.24",
+        "total_october_to_december_effect": "16706.92"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "bond",
+      "allocation": "growth",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11355574.81",
+          "base_after_tax_real": "5259828.30",
+          "base_real_shortfall": "3740171.70",
+          "base_monthly_max_drawdown": {
+            "percent": "3.1719",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61594,
+            "increase_over_base_sip": 36594,
+            "preceding_sip": 61593,
+            "cash_at_crossing": "19430577.4551534665060957296936911093958293",
+            "cash_at_preceding_sip": "19430324.5302436468790689142130553726295838",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000116.95",
+            "total_contributed": "15979796.77"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11544511.92",
+          "base_after_tax_real": "5279191.25",
+          "base_real_shortfall": "3720808.75",
+          "base_monthly_max_drawdown": {
+            "percent": "3.2074",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 60847,
+            "increase_over_base_sip": 35847,
+            "preceding_sip": 60846,
+            "cash_at_crossing": "19681388.7337934330333710359522099708737021",
+            "cash_at_preceding_sip": "19681159.2107281567088422665132287258858111",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000104.63",
+            "total_contributed": "16152576.59"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5219831.20",
+        "exit_timing_effect_at_120_payments": "-39997.11",
+        "two_additional_payments_effect_at_december_exit": "59360.06",
+        "total_october_to_december_effect": "19362.95"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "accrual_in_net_receivables",
+      "allocation": "defensive",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11320311.82",
+          "base_after_tax_real": "5243494.72",
+          "base_real_shortfall": "3756505.28",
+          "base_monthly_max_drawdown": {
+            "percent": "7.2373",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61929,
+            "increase_over_base_sip": 36929,
+            "preceding_sip": 61928,
+            "cash_at_crossing": "19430506.1280037632537442942414398360026022",
+            "cash_at_preceding_sip": "19430286.6256588160862639995789666249592192",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000083.91",
+            "total_contributed": "16043865.22"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11492063.80",
+          "base_after_tax_real": "5255207.24",
+          "base_real_shortfall": "3744792.76",
+          "base_monthly_max_drawdown": {
+            "percent": "7.2283",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61299,
+            "increase_over_base_sip": 36299,
+            "preceding_sip": 61298,
+            "cash_at_crossing": "19681179.9429635319103796572024225505482866",
+            "cash_at_preceding_sip": "19680953.7005424076851245273177616112163679",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000009.16",
+            "total_contributed": "16241365.93"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5195867.30",
+        "exit_timing_effect_at_120_payments": "-47627.42",
+        "two_additional_payments_effect_at_december_exit": "59339.95",
+        "total_october_to_december_effect": "11712.52"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "accrual_in_net_receivables",
+      "allocation": "diversified",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11267302.35",
+          "base_after_tax_real": "5218941.08",
+          "base_real_shortfall": "3781058.92",
+          "base_monthly_max_drawdown": {
+            "percent": "4.9353",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 62219,
+            "increase_over_base_sip": 37219,
+            "preceding_sip": 62218,
+            "cash_at_crossing": "19430479.5754518795678977654716422584303397",
+            "cash_at_preceding_sip": "19430263.2069571779984594795560006487689556",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000071.61",
+            "total_contributed": "16099327.45"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11450654.05",
+          "base_after_tax_real": "5236270.98",
+          "base_real_shortfall": "3763729.02",
+          "base_monthly_max_drawdown": {
+            "percent": "4.9459",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61493,
+            "increase_over_base_sip": 36493,
+            "preceding_sip": 61492,
+            "cash_at_crossing": "19681335.5238092926489022991773687745045654",
+            "cash_at_preceding_sip": "19681103.0454207033953516481418906391307725",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000080.30",
+            "total_contributed": "16279474.62"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5176919.73",
+        "exit_timing_effect_at_120_payments": "-42021.34",
+        "two_additional_payments_effect_at_december_exit": "59351.24",
+        "total_october_to_december_effect": "17329.90"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "accrual_in_net_receivables",
+      "allocation": "growth",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11317604.24",
+          "base_after_tax_real": "5242240.59",
+          "base_real_shortfall": "3757759.41",
+          "base_monthly_max_drawdown": {
+            "percent": "4.1923",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61868,
+            "increase_over_base_sip": 36868,
+            "preceding_sip": 61867,
+            "cash_at_crossing": "19430470.1812265049677734019772372618505693",
+            "cash_at_preceding_sip": "19430244.1027189724757446463467571843016898",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000067.26",
+            "total_contributed": "16032199.02"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11506722.37",
+          "base_after_tax_real": "5261910.46",
+          "base_real_shortfall": "3738089.54",
+          "base_monthly_max_drawdown": {
+            "percent": "4.2117",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61111,
+            "increase_over_base_sip": 36111,
+            "preceding_sip": 61110,
+            "cash_at_crossing": "19681381.2458635322746961868990459299657713",
+            "cash_at_preceding_sip": "19681158.6326437974775321136934238219733188",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000101.21",
+            "total_contributed": "16204435.85"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5202550.41",
+        "exit_timing_effect_at_120_payments": "-39690.18",
+        "two_additional_payments_effect_at_december_exit": "59360.06",
+        "total_october_to_december_effect": "19669.88"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "market_value_includes_accrual",
+      "allocation": "defensive",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11376888.97",
+          "base_after_tax_real": "5269700.88",
+          "base_real_shortfall": "3730299.12",
+          "base_monthly_max_drawdown": {
+            "percent": "7.4271",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61568,
+            "increase_over_base_sip": 36568,
+            "preceding_sip": 61567,
+            "cash_at_crossing": "19430362.5026230353926999909048046587392107",
+            "cash_at_preceding_sip": "19430141.7328428137533222014590554962487543",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000017.38",
+            "total_contributed": "15974824.29"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11548836.52",
+          "base_after_tax_real": "5281168.85",
+          "base_real_shortfall": "3718831.15",
+          "base_monthly_max_drawdown": {
+            "percent": "7.4160",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 60949,
+            "increase_over_base_sip": 35949,
+            "preceding_sip": 60948,
+            "cash_at_crossing": "19681225.8813685299792383615336917222384083",
+            "cash_at_preceding_sip": "19680998.6977765305965318241999231190251877",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000030.16",
+            "total_contributed": "16172613.12"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5221828.90",
+        "exit_timing_effect_at_120_payments": "-47871.98",
+        "two_additional_payments_effect_at_december_exit": "59339.95",
+        "total_october_to_december_effect": "11467.96"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "market_value_includes_accrual",
+      "allocation": "diversified",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11289941.21",
+          "base_after_tax_real": "5229427.25",
+          "base_real_shortfall": "3770572.75",
+          "base_monthly_max_drawdown": {
+            "percent": "5.0204",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 62074,
+            "increase_over_base_sip": 37074,
+            "preceding_sip": 62073,
+            "cash_at_crossing": "19430423.4684017605918880004560921029890132",
+            "cash_at_preceding_sip": "19430196.7246825641094719359998840346516447",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000045.62",
+            "total_contributed": "16071596.34"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11473357.14",
+          "base_after_tax_real": "5246652.87",
+          "base_real_shortfall": "3753347.13",
+          "base_monthly_max_drawdown": {
+            "percent": "5.0300",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61352,
+            "increase_over_base_sip": 36352,
+            "preceding_sip": 61351,
+            "cash_at_crossing": "19681229.1472117480698757602181898597797178",
+            "cash_at_preceding_sip": "19681005.9778413528912458730621253634564429",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000031.66",
+            "total_contributed": "16251777.06"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5187301.63",
+        "exit_timing_effect_at_120_payments": "-42125.62",
+        "two_additional_payments_effect_at_december_exit": "59351.24",
+        "total_october_to_december_effect": "17225.63"
+      }
+    },
+    {
+      "scenario": "low_growth_high_inflation",
+      "route": "market_value_includes_accrual",
+      "allocation": "growth",
+      "inflation": "0.08",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11328923.67",
+          "base_after_tax_real": "5247483.67",
+          "base_real_shortfall": "3752516.33",
+          "base_monthly_max_drawdown": {
+            "percent": "4.2362",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "19430324.97545508028416000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61796,
+            "increase_over_base_sip": 36796,
+            "preceding_sip": 61795,
+            "cash_at_crossing": "19430467.7055648865112808358330315271153367",
+            "cash_at_preceding_sip": "19430241.4394451065627631909322682202284658",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 19,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000066.11",
+            "total_contributed": "16018429.09"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11518078.91",
+          "base_after_tax_real": "5267103.70",
+          "base_real_shortfall": "3732896.30",
+          "base_monthly_max_drawdown": {
+            "percent": "4.2550",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "19681159.9195118245355212864802641884152360",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 61041,
+            "increase_over_base_sip": 36041,
+            "preceding_sip": 61040,
+            "cash_at_crossing": "19681351.9863780794663825749897101817359724",
+            "cash_at_preceding_sip": "19681129.1849241696377282202942665409672596",
+            "anchor_low_sip": 55000,
+            "anchor_high_sip": 65000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000087.83",
+            "total_contributed": "16190685.29"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "5207743.64",
+        "exit_timing_effect_at_120_payments": "-39740.03",
+        "two_additional_payments_effect_at_december_exit": "59360.06",
+        "total_october_to_december_effect": "19620.03"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "lic",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12152841.72",
+          "base_after_tax_real": "6786083.34",
+          "base_real_shortfall": "2213916.66",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1624",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41742,
+            "increase_over_base_sip": 16742,
+            "preceding_sip": 41741,
+            "cash_at_crossing": "16117674.8242803530143118546258698168912495",
+            "cash_at_preceding_sip": "16117435.6208216981571361079404916240465224",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000025.44",
+            "total_contributed": "12183119.73"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12390072.82",
+          "base_after_tax_real": "6851687.74",
+          "base_real_shortfall": "2148312.26",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1624",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40917,
+            "increase_over_base_sip": 15917,
+            "preceding_sip": 40916,
+            "cash_at_crossing": "16274988.9907228135970317606509623638232217",
+            "cash_at_preceding_sip": "16274736.5125993589583462028475955638012632",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000039.32",
+            "total_contributed": "12237595.55"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6779893.31",
+        "exit_timing_effect_at_120_payments": "-6190.03",
+        "two_additional_payments_effect_at_december_exit": "71794.43",
+        "total_october_to_december_effect": "65604.40"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "lic",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12244475.06",
+          "base_after_tax_real": "6837250.92",
+          "base_real_shortfall": "2162749.08",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1838",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40847,
+            "increase_over_base_sip": 15847,
+            "preceding_sip": 40846,
+            "cash_at_crossing": "16117794.6184375415378359431478991802365296",
+            "cash_at_preceding_sip": "16117553.5002329642102743824019495157318955",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000092.33",
+            "total_contributed": "12011951.79"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12498477.79",
+          "base_after_tax_real": "6911635.49",
+          "base_real_shortfall": "2088364.51",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1838",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39982,
+            "increase_over_base_sip": 14982,
+            "preceding_sip": 39981,
+            "cash_at_crossing": "16275068.6632135304755491240982687985148043",
+            "cash_at_preceding_sip": "16274811.2179333917571397233443928911836354",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000083.37",
+            "total_contributed": "12053927.35"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6839804.62",
+        "exit_timing_effect_at_120_payments": "2553.70",
+        "two_additional_payments_effect_at_december_exit": "71830.87",
+        "total_october_to_december_effect": "74384.57"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "lic",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12283587.49",
+          "base_after_tax_real": "6859091.10",
+          "base_real_shortfall": "2140908.90",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6452",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40453,
+            "increase_over_base_sip": 15453,
+            "preceding_sip": 40452,
+            "cash_at_crossing": "16117762.8211892656511365774593639715994275",
+            "cash_at_preceding_sip": "16117516.7373352524387380824173024957407658",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000074.57",
+            "total_contributed": "11936599.65"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12545901.53",
+          "base_after_tax_real": "6937860.73",
+          "base_real_shortfall": "2062139.27",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6452",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39568,
+            "increase_over_base_sip": 14568,
+            "preceding_sip": 39567,
+            "cash_at_crossing": "16274963.1448894152079363105303094145788050",
+            "cash_at_preceding_sip": "16274718.8348574640667285426654736292942806",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000025.02",
+            "total_contributed": "11972602.60"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6866010.45",
+        "exit_timing_effect_at_120_payments": "6919.35",
+        "two_additional_payments_effect_at_december_exit": "71850.28",
+        "total_october_to_december_effect": "78769.63"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "bond",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12274511.30",
+          "base_after_tax_real": "6854023.00",
+          "base_real_shortfall": "2145977.00",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1126",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41093,
+            "increase_over_base_sip": 16093,
+            "preceding_sip": 41092,
+            "cash_at_crossing": "16117850.3024243282000117102832842365757147",
+            "cash_at_preceding_sip": "16117586.4721950695919418573096362053595434",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000123.42",
+            "total_contributed": "12058999.07"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12494927.67",
+          "base_after_tax_real": "6909672.28",
+          "base_real_shortfall": "2090327.72",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1126",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40379,
+            "increase_over_base_sip": 15379,
+            "preceding_sip": 40378,
+            "cash_at_crossing": "16274993.5144208755532328020567897820477785",
+            "cash_at_preceding_sip": "16274765.6779633951622967626614688313094115",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000041.82",
+            "total_contributed": "12131912.67"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6837856.85",
+        "exit_timing_effect_at_120_payments": "-16166.15",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "55649.28"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "bond",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12292892.86",
+          "base_after_tax_real": "6864287.17",
+          "base_real_shortfall": "2135712.83",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1623",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40598,
+            "increase_over_base_sip": 15598,
+            "preceding_sip": 40597,
+            "cash_at_crossing": "16117669.9244510939479238698856526552715267",
+            "cash_at_preceding_sip": "16117416.8064792090357055169554298463794202",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000022.70",
+            "total_contributed": "11964330.77"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12540167.18",
+          "base_after_tax_real": "6934689.65",
+          "base_real_shortfall": "2065310.35",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1623",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39776,
+            "increase_over_base_sip": 14776,
+            "preceding_sip": 39775,
+            "cash_at_crossing": "16275001.3441124512943413072727230926669588",
+            "cash_at_preceding_sip": "16274742.8124681724512878198905375522419936",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000046.15",
+            "total_contributed": "12013461.41"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6862852.59",
+        "exit_timing_effect_at_120_payments": "-1434.58",
+        "two_additional_payments_effect_at_december_exit": "71837.06",
+        "total_october_to_december_effect": "70402.48"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "bond",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12307531.93",
+          "base_after_tax_real": "6872461.54",
+          "base_real_shortfall": "2127538.46",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6341",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40332,
+            "increase_over_base_sip": 15332,
+            "preceding_sip": 40331,
+            "cash_at_crossing": "16117836.1829894638352331005203340706504951",
+            "cash_at_preceding_sip": "16117601.6106735377385060977817288155242027",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000115.54",
+            "total_contributed": "11913458.51"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12566485.98",
+          "base_after_tax_real": "6949243.90",
+          "base_real_shortfall": "2050756.10",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6341",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39468,
+            "increase_over_base_sip": 14468,
+            "preceding_sip": 39467,
+            "cash_at_crossing": "16274973.8172904223378465287959733552955316",
+            "cash_at_preceding_sip": "16274700.1350206487643218037308606595704809",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000030.92",
+            "total_contributed": "11952958.94"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6877390.52",
+        "exit_timing_effect_at_120_payments": "4928.97",
+        "two_additional_payments_effect_at_december_exit": "71853.38",
+        "total_october_to_december_effect": "76782.35"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "accrual_in_net_receivables",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12204615.39",
+          "base_after_tax_real": "6814993.49",
+          "base_real_shortfall": "2185006.51",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1383",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41493,
+            "increase_over_base_sip": 16493,
+            "preceding_sip": 41492,
+            "cash_at_crossing": "16117728.5642953826425398805199109752179735",
+            "cash_at_preceding_sip": "16117488.3431208176772668482475282955898582",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000055.45",
+            "total_contributed": "12135498.71"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12427879.00",
+          "base_after_tax_real": "6872594.49",
+          "base_real_shortfall": "2127405.51",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1383",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40750,
+            "increase_over_base_sip": 15750,
+            "preceding_sip": 40749,
+            "cash_at_crossing": "16274950.0483661781660441349082692808450942",
+            "cash_at_preceding_sip": "16274712.3966783361084605375524655281462822",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000017.78",
+            "total_contributed": "12204790.64"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6800779.06",
+        "exit_timing_effect_at_120_payments": "-14214.43",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "57601.00"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "accrual_in_net_receivables",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12265272.57",
+          "base_after_tax_real": "6848864.14",
+          "base_real_shortfall": "2151135.86",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1692",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40751,
+            "increase_over_base_sip": 15751,
+            "preceding_sip": 40750,
+            "cash_at_crossing": "16117870.3876381280890074152841463401068932",
+            "cash_at_preceding_sip": "16117625.5508729655872881192822830852482741",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000134.64",
+            "total_contributed": "11993591.88"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12513700.31",
+          "base_after_tax_real": "6920053.52",
+          "base_real_shortfall": "2079946.48",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1692",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39917,
+            "increase_over_base_sip": 14917,
+            "preceding_sip": 39916,
+            "cash_at_crossing": "16275021.5527813153258557185181193787596966",
+            "cash_at_preceding_sip": "16274768.7504094733584667627603663575375458",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000057.32",
+            "total_contributed": "12041158.97"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6848210.93",
+        "exit_timing_effect_at_120_payments": "-653.21",
+        "two_additional_payments_effect_at_december_exit": "71842.59",
+        "total_october_to_december_effect": "71189.38"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "accrual_in_net_receivables",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12294068.18",
+          "base_after_tax_real": "6864943.46",
+          "base_real_shortfall": "2135056.54",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6367",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40405,
+            "increase_over_base_sip": 15405,
+            "preceding_sip": 40404,
+            "cash_at_crossing": "16117690.7757196604818040162294084684368533",
+            "cash_at_preceding_sip": "16117442.5704527511543176555382628593477740",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000034.35",
+            "total_contributed": "11927419.69"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12553611.52",
+          "base_after_tax_real": "6942124.34",
+          "base_real_shortfall": "2057875.66",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6367",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39536,
+            "increase_over_base_sip": 14536,
+            "preceding_sip": 39535,
+            "cash_at_crossing": "16275033.1607894030520797098470683507867347",
+            "cash_at_preceding_sip": "16274776.7153936703487042077944488251036174",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000063.74",
+            "total_contributed": "11966316.63"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6870265.44",
+        "exit_timing_effect_at_120_payments": "5321.98",
+        "two_additional_payments_effect_at_december_exit": "71858.91",
+        "total_october_to_december_effect": "77180.88"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "market_value_includes_accrual",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12262382.45",
+          "base_after_tax_real": "6847250.31",
+          "base_real_shortfall": "2152749.69",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1228",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41207,
+            "increase_over_base_sip": 16207,
+            "preceding_sip": 41206,
+            "cash_at_crossing": "16117667.2956314317710804239901613599964022",
+            "cash_at_preceding_sip": "16117426.1339009932560331000373580901199735",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000021.23",
+            "total_contributed": "12080801.47"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12486024.49",
+          "base_after_tax_real": "6904748.84",
+          "base_real_shortfall": "2095251.16",
+          "base_monthly_max_drawdown": {
+            "percent": "10.1228",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40473,
+            "increase_over_base_sip": 15473,
+            "preceding_sip": 40472,
+            "cash_at_crossing": "16275059.2046515742873370023797800549745434",
+            "cash_at_preceding_sip": "16274804.0631683860659431146170272028528528",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000078.14",
+            "total_contributed": "12150377.71"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6832933.41",
+        "exit_timing_effect_at_120_payments": "-14316.90",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "57498.53"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "market_value_includes_accrual",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12288385.40",
+          "base_after_tax_real": "6861770.22",
+          "base_real_shortfall": "2138229.78",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1603",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40640,
+            "increase_over_base_sip": 15640,
+            "preceding_sip": 40639,
+            "cash_at_crossing": "16117678.9192716678068672640261499678117323",
+            "cash_at_preceding_sip": "16117433.7062841558852382513521184768537880",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000027.72",
+            "total_contributed": "11972363.23"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12536954.51",
+          "base_after_tax_real": "6932913.04",
+          "base_real_shortfall": "2067086.96",
+          "base_monthly_max_drawdown": {
+            "percent": "19.1603",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39810,
+            "increase_over_base_sip": 14810,
+            "preceding_sip": 39809,
+            "cash_at_crossing": "16274963.5895428715572962263394431949998777",
+            "cash_at_preceding_sip": "16274710.4084745578956396656676003428032895",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000025.27",
+            "total_contributed": "12020140.26"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6861075.99",
+        "exit_timing_effect_at_120_payments": "-694.23",
+        "two_additional_payments_effect_at_december_exit": "71837.06",
+        "total_october_to_december_effect": "71142.82"
+      }
+    },
+    {
+      "scenario": "early_equity_shock",
+      "route": "market_value_includes_accrual",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12305629.59",
+          "base_after_tax_real": "6871399.29",
+          "base_real_shortfall": "2128600.71",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6315",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 40351,
+            "increase_over_base_sip": 15351,
+            "preceding_sip": 40350,
+            "cash_at_crossing": "16117775.6384430305547112987192779144386891",
+            "cash_at_preceding_sip": "16117527.2450649465172700796920481872999476",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000081.73",
+            "total_contributed": "11917092.24"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12565238.62",
+          "base_after_tax_real": "6948554.11",
+          "base_real_shortfall": "2051445.89",
+          "base_monthly_max_drawdown": {
+            "percent": "23.6315",
+            "on": "2027-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39484,
+            "increase_over_base_sip": 14484,
+            "preceding_sip": 39483,
+            "cash_at_crossing": "16275140.9810797407711886569244906714386313",
+            "cash_at_preceding_sip": "16274874.3463357722206793524148262302682958",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000123.37",
+            "total_contributed": "11956101.93"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6876695.20",
+        "exit_timing_effect_at_120_payments": "5295.91",
+        "two_additional_payments_effect_at_december_exit": "71858.91",
+        "total_october_to_december_effect": "77154.82"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "lic",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11636712.36",
+          "base_after_tax_real": "6497879.40",
+          "base_real_shortfall": "2502120.60",
+          "base_monthly_max_drawdown": {
+            "percent": "16.2762",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 45729,
+            "increase_over_base_sip": 20729,
+            "preceding_sip": 45728,
+            "cash_at_crossing": "16117781.2246997438420433943172112681101190",
+            "cash_at_preceding_sip": "16117566.2489936068906143424656969096128311",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000084.85",
+            "total_contributed": "12945629.87"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11864874.85",
+          "base_after_tax_real": "6561254.21",
+          "base_real_shortfall": "2438745.79",
+          "base_monthly_max_drawdown": {
+            "percent": "15.4956",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 44771,
+            "increase_over_base_sip": 19771,
+            "preceding_sip": 44770,
+            "cash_at_crossing": "16275054.4847378988808304788002644771003486",
+            "cash_at_preceding_sip": "16274841.1810459724799856647381374555968025",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000075.53",
+            "total_contributed": "12994662.13"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6489459.79",
+        "exit_timing_effect_at_120_payments": "-8419.61",
+        "two_additional_payments_effect_at_december_exit": "71794.43",
+        "total_october_to_december_effect": "63374.81"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "lic",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11285953.39",
+          "base_after_tax_real": "6302017.42",
+          "base_real_shortfall": "2697982.58",
+          "base_monthly_max_drawdown": {
+            "percent": "22.2744",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48446,
+            "increase_over_base_sip": 23446,
+            "preceding_sip": 48445,
+            "cash_at_crossing": "16117638.1443952458343544613218438850785866",
+            "cash_at_preceding_sip": "16117432.9917228380037534063428811269188737",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000004.96",
+            "total_contributed": "13465253.67"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11523110.12",
+          "base_after_tax_real": "6372258.94",
+          "base_real_shortfall": "2627741.06",
+          "base_monthly_max_drawdown": {
+            "percent": "21.4899",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 47303,
+            "increase_over_base_sip": 22303,
+            "preceding_sip": 47302,
+            "cash_at_crossing": "16275025.0970974481962040225689947676128213",
+            "cash_at_preceding_sip": "16274808.2860870825401206907728792011149900",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000059.28",
+            "total_contributed": "13492039.55"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6300428.08",
+        "exit_timing_effect_at_120_payments": "-1589.35",
+        "two_additional_payments_effect_at_december_exit": "71830.87",
+        "total_october_to_december_effect": "70241.52"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "lic",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11103864.66",
+          "base_after_tax_real": "6200340.03",
+          "base_real_shortfall": "2799659.97",
+          "base_monthly_max_drawdown": {
+            "percent": "25.3558",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 49953,
+            "increase_over_base_sip": 24953,
+            "preceding_sip": 49952,
+            "cash_at_crossing": "16117660.1081374820119979455688252574655641",
+            "cash_at_preceding_sip": "16117461.5073905731961585299825800282548456",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000017.22",
+            "total_contributed": "13753466.05"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11345459.02",
+          "base_after_tax_real": "6274018.21",
+          "base_real_shortfall": "2725981.79",
+          "base_monthly_max_drawdown": {
+            "percent": "24.5698",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48705,
+            "increase_over_base_sip": 23705,
+            "preceding_sip": 48704,
+            "cash_at_crossing": "16275085.1476737594615606311993324423368077",
+            "cash_at_preceding_sip": "16274877.4893422199402404429607415611237678",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000092.49",
+            "total_contributed": "13767443.64"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6202167.93",
+        "exit_timing_effect_at_120_payments": "1827.89",
+        "two_additional_payments_effect_at_december_exit": "71850.28",
+        "total_october_to_december_effect": "73678.18"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "bond",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11826871.94",
+          "base_after_tax_real": "6604063.52",
+          "base_real_shortfall": "2395936.48",
+          "base_monthly_max_drawdown": {
+            "percent": "11.6247",
+            "on": "2036-05-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 44666,
+            "increase_over_base_sip": 19666,
+            "preceding_sip": 44665,
+            "cash_at_crossing": "16117810.5373381387555999508539549043069501",
+            "cash_at_preceding_sip": "16117595.3916025726031968289864640917283431",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000101.22",
+            "total_contributed": "12742332.09"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12042679.70",
+          "base_after_tax_real": "6659579.97",
+          "base_real_shortfall": "2340420.03",
+          "base_monthly_max_drawdown": {
+            "percent": "11.6247",
+            "on": "2036-05-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 44120,
+            "increase_over_base_sip": 19120,
+            "preceding_sip": 44119,
+            "cash_at_crossing": "16275129.4341325423922141693508347591692888",
+            "cash_at_preceding_sip": "16274917.2443825382291700590204318539947162",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000116.98",
+            "total_contributed": "12866781.92"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6587753.48",
+        "exit_timing_effect_at_120_payments": "-16310.03",
+        "two_additional_payments_effect_at_december_exit": "71826.49",
+        "total_october_to_december_effect": "55516.46"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "bond",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11321561.19",
+          "base_after_tax_real": "6321900.64",
+          "base_real_shortfall": "2678099.36",
+          "base_monthly_max_drawdown": {
+            "percent": "20.8902",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48241,
+            "increase_over_base_sip": 23241,
+            "preceding_sip": 48240,
+            "cash_at_crossing": "16117659.3710438591933730352045398113262439",
+            "cash_at_preceding_sip": "16117458.9431515353436641448527771920763746",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000016.81",
+            "total_contributed": "13426047.60"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11556269.52",
+          "base_after_tax_real": "6390596.03",
+          "base_real_shortfall": "2609403.97",
+          "base_monthly_max_drawdown": {
+            "percent": "20.4869",
+            "on": "2036-05-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 47112,
+            "increase_over_base_sip": 22112,
+            "preceding_sip": 47111,
+            "cash_at_crossing": "16275130.6295009208394170189570609444504042",
+            "cash_at_preceding_sip": "16274913.3333576487480286952827274944606918",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000117.64",
+            "total_contributed": "13454520.16"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6318742.38",
+        "exit_timing_effect_at_120_payments": "-3158.25",
+        "two_additional_payments_effect_at_december_exit": "71853.65",
+        "total_october_to_december_effect": "68695.39"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "bond",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11111699.10",
+          "base_after_tax_real": "6204714.74",
+          "base_real_shortfall": "2795285.26",
+          "base_monthly_max_drawdown": {
+            "percent": "24.7751",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 49945,
+            "increase_over_base_sip": 24945,
+            "preceding_sip": 49944,
+            "cash_at_crossing": "16117817.6189081790015976227315210905863727",
+            "cash_at_preceding_sip": "16117617.4627673503318976011968223596361069",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000105.17",
+            "total_contributed": "13751936.06"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11355183.47",
+          "base_after_tax_real": "6279395.81",
+          "base_real_shortfall": "2720604.19",
+          "base_monthly_max_drawdown": {
+            "percent": "24.5210",
+            "on": "2036-05-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48668,
+            "increase_over_base_sip": 23668,
+            "preceding_sip": 48667,
+            "cash_at_crossing": "16274979.2184641908239888682228580197606803",
+            "cash_at_preceding_sip": "16274771.5601326513026686799842671385476405",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000033.91",
+            "total_contributed": "13760175.48"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6207520.31",
+        "exit_timing_effect_at_120_payments": "2805.58",
+        "two_additional_payments_effect_at_december_exit": "71875.50",
+        "total_october_to_december_effect": "74681.07"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "accrual_in_net_receivables",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11688486.02",
+          "base_after_tax_real": "6526789.55",
+          "base_real_shortfall": "2473210.45",
+          "base_monthly_max_drawdown": {
+            "percent": "16.5453",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 45448,
+            "increase_over_base_sip": 20448,
+            "preceding_sip": 45447,
+            "cash_at_crossing": "16117827.7690902803445974235960801861512878",
+            "cash_at_preceding_sip": "16117595.5363381611370206139700997272487300",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000110.84",
+            "total_contributed": "12891888.88"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11902681.03",
+          "base_after_tax_real": "6582160.96",
+          "base_real_shortfall": "2417839.04",
+          "base_monthly_max_drawdown": {
+            "percent": "15.8699",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 44585,
+            "increase_over_base_sip": 19585,
+            "preceding_sip": 44584,
+            "cash_at_crossing": "16275063.2590586193787509803168596402354672",
+            "cash_at_preceding_sip": "16274840.3924897074048681990475380330679304",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000080.39",
+            "total_contributed": "12958124.93"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6510345.54",
+        "exit_timing_effect_at_120_payments": "-16444.01",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "55371.42"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "accrual_in_net_receivables",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11306750.90",
+          "base_after_tax_real": "6313630.65",
+          "base_real_shortfall": "2686369.35",
+          "base_monthly_max_drawdown": {
+            "percent": "22.3602",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48326,
+            "increase_over_base_sip": 23326,
+            "preceding_sip": 48325,
+            "cash_at_crossing": "16117822.0190390272364459013679537252164667",
+            "cash_at_preceding_sip": "16117622.6235408271756691150908227005959200",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000107.63",
+            "total_contributed": "13442303.78"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11538332.65",
+          "base_after_tax_real": "6380676.97",
+          "base_real_shortfall": "2619323.03",
+          "base_monthly_max_drawdown": {
+            "percent": "21.6161",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 47224,
+            "increase_over_base_sip": 22224,
+            "preceding_sip": 47223,
+            "cash_at_crossing": "16275105.0875329107397961896115322643588927",
+            "cash_at_preceding_sip": "16274898.3146676532135658923001032276948231",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000103.52",
+            "total_contributed": "13476521.06"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6308839.92",
+        "exit_timing_effect_at_120_payments": "-4790.73",
+        "two_additional_payments_effect_at_december_exit": "71837.06",
+        "total_october_to_december_effect": "67046.33"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "accrual_in_net_receivables",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11114355.35",
+          "base_after_tax_real": "6206197.98",
+          "base_real_shortfall": "2793802.02",
+          "base_monthly_max_drawdown": {
+            "percent": "25.3935",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 49890,
+            "increase_over_base_sip": 24890,
+            "preceding_sip": 49889,
+            "cash_at_crossing": "16117672.8624066244888037894818990533371249",
+            "cash_at_preceding_sip": "16117470.5848528997040159022981161891564413",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000024.34",
+            "total_contributed": "13741417.36"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11353159.01",
+          "base_after_tax_real": "6278276.29",
+          "base_real_shortfall": "2721723.71",
+          "base_monthly_max_drawdown": {
+            "percent": "24.6272",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48663,
+            "increase_over_base_sip": 23663,
+            "preceding_sip": 48662,
+            "cash_at_crossing": "16274937.9053866130514489726809395751997985",
+            "cash_at_preceding_sip": "16274728.1116912919679610502545649535881660",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000011.07",
+            "total_contributed": "13759193.30"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6206422.91",
+        "exit_timing_effect_at_120_payments": "224.93",
+        "two_additional_payments_effect_at_december_exit": "71853.38",
+        "total_october_to_december_effect": "72078.31"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "market_value_includes_accrual",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11746253.09",
+          "base_after_tax_real": "6559046.37",
+          "base_real_shortfall": "2440953.63",
+          "base_monthly_max_drawdown": {
+            "percent": "16.6318",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 45124,
+            "increase_over_base_sip": 20124,
+            "preceding_sip": 45123,
+            "cash_at_crossing": "16117842.2709124650897038762585591315545364",
+            "cash_at_preceding_sip": "16117625.5775565448120871344652270625755295",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000118.94",
+            "total_contributed": "12829924.17"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11960836.52",
+          "base_after_tax_real": "6614320.84",
+          "base_real_shortfall": "2385679.16",
+          "base_monthly_max_drawdown": {
+            "percent": "15.9561",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 44271,
+            "increase_over_base_sip": 19271,
+            "preceding_sip": 44270,
+            "cash_at_crossing": "16275128.5310057964319440660356694168837616",
+            "cash_at_preceding_sip": "16274884.1567671033095670191416222656131801",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000116.48",
+            "total_contributed": "12896443.84"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6542505.41",
+        "exit_timing_effect_at_120_payments": "-16540.96",
+        "two_additional_payments_effect_at_december_exit": "71815.43",
+        "total_october_to_december_effect": "55274.47"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "market_value_includes_accrual",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11329863.72",
+          "base_after_tax_real": "6326536.73",
+          "base_real_shortfall": "2673463.27",
+          "base_monthly_max_drawdown": {
+            "percent": "22.3795",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48186,
+            "increase_over_base_sip": 23186,
+            "preceding_sip": 48185,
+            "cash_at_crossing": "16117797.0620105248211647869980231859868642",
+            "cash_at_preceding_sip": "16117587.2902899753404782840487239252669915",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000093.69",
+            "total_contributed": "13415528.90"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11561596.84",
+          "base_after_tax_real": "6393542.03",
+          "base_real_shortfall": "2606457.97",
+          "base_monthly_max_drawdown": {
+            "percent": "21.6353",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 47089,
+            "increase_over_base_sip": 22089,
+            "preceding_sip": 47088,
+            "cash_at_crossing": "16275051.7210202873174998792514651097002110",
+            "cash_at_preceding_sip": "16274844.4466174941357510090860856160977935",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000074.01",
+            "total_contributed": "13450002.12"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6321704.97",
+        "exit_timing_effect_at_120_payments": "-4831.75",
+        "two_additional_payments_effect_at_december_exit": "71837.06",
+        "total_october_to_december_effect": "67005.30"
+      }
+    },
+    {
+      "scenario": "late_equity_shock",
+      "route": "market_value_includes_accrual",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11125906.76",
+          "base_after_tax_real": "6212648.23",
+          "base_real_shortfall": "2787351.77",
+          "base_monthly_max_drawdown": {
+            "percent": "25.3994",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 49817,
+            "increase_over_base_sip": 24817,
+            "preceding_sip": 49816,
+            "cash_at_crossing": "16117655.7236455054178727684386616036415115",
+            "cash_at_preceding_sip": "16117453.2579806059231300229187946214111654",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000014.77",
+            "total_contributed": "13727456.18"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11364786.11",
+          "base_after_tax_real": "6284706.05",
+          "base_real_shortfall": "2715293.95",
+          "base_monthly_max_drawdown": {
+            "percent": "24.6330",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 48593,
+            "increase_over_base_sip": 23593,
+            "preceding_sip": 48592,
+            "cash_at_crossing": "16274991.9946102016041696201169772851322556",
+            "cash_at_preceding_sip": "16274792.0115666446735478952335577480334049",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 18,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000040.98",
+            "total_contributed": "13745442.74"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6212852.68",
+        "exit_timing_effect_at_120_payments": "204.45",
+        "two_additional_payments_effect_at_december_exit": "71853.38",
+        "total_october_to_december_effect": "72057.83"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "lic",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11536976.00",
+          "base_after_tax_real": "6442187.14",
+          "base_real_shortfall": "2557812.86",
+          "base_monthly_max_drawdown": {
+            "percent": "14.3046",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 46148,
+            "increase_over_base_sip": 21148,
+            "preceding_sip": 46147,
+            "cash_at_crossing": "16117756.0508690011446120343069922396198415",
+            "cash_at_preceding_sip": "16117540.9140535071905801540269527824492204",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000070.79",
+            "total_contributed": "13025763.25"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "11768439.94",
+          "base_after_tax_real": "6507925.89",
+          "base_real_shortfall": "2492074.11",
+          "base_monthly_max_drawdown": {
+            "percent": "14.3046",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 45152,
+            "increase_over_base_sip": 20152,
+            "preceding_sip": 45151,
+            "cash_at_crossing": "16275058.7938684365656020515779841726590435",
+            "cash_at_preceding_sip": "16274831.0335380222667977161450294376062787",
+            "anchor_low_sip": 45000,
+            "anchor_high_sip": 55000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000077.92",
+            "total_contributed": "13069504.47"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6436131.54",
+        "exit_timing_effect_at_120_payments": "-6055.60",
+        "two_additional_payments_effect_at_december_exit": "71794.34",
+        "total_october_to_december_effect": "65738.74"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "lic",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "11924293.85",
+          "base_after_tax_real": "6658463.41",
+          "base_real_shortfall": "2341536.59",
+          "base_monthly_max_drawdown": {
+            "percent": "16.6982",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 44095,
+            "increase_over_base_sip": 19095,
+            "preceding_sip": 44094,
+            "cash_at_crossing": "16117761.7729092864667609047146420413620471",
+            "cash_at_preceding_sip": "16117551.2072996803716048191239592729614760",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000073.99",
+            "total_contributed": "12633128.85"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12175448.38",
+          "base_after_tax_real": "6733000.81",
+          "base_real_shortfall": "2266999.19",
+          "base_monthly_max_drawdown": {
+            "percent": "16.6982",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 43062,
+            "increase_over_base_sip": 18062,
+            "preceding_sip": 43061,
+            "cash_at_crossing": "16274918.2836050618170828897078054767395511",
+            "cash_at_preceding_sip": "16274694.1290640515198003665705441134641973",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000000.21",
+            "total_contributed": "12658952.01"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6661170.03",
+        "exit_timing_effect_at_120_payments": "2706.62",
+        "two_additional_payments_effect_at_december_exit": "71830.78",
+        "total_october_to_december_effect": "74537.41"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "lic",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12111517.33",
+          "base_after_tax_real": "6763008.02",
+          "base_real_shortfall": "2236991.98",
+          "base_monthly_max_drawdown": {
+            "percent": "17.8989",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 43125,
+            "increase_over_base_sip": 18125,
+            "preceding_sip": 43124,
+            "cash_at_crossing": "16117794.9538273567802318285071269251997232",
+            "cash_at_preceding_sip": "16117593.1217639415229683777359305891773264",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000092.52",
+            "total_contributed": "12447617.23"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12372363.57",
+          "base_after_tax_real": "6841894.56",
+          "base_real_shortfall": "2158105.44",
+          "base_monthly_max_drawdown": {
+            "percent": "17.8989",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42076,
+            "increase_over_base_sip": 17076,
+            "preceding_sip": 42075,
+            "cash_at_crossing": "16275115.1600453823675267995809985063742429",
+            "cash_at_preceding_sip": "16274904.9634309907919585903371463599286911",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000109.09",
+            "total_contributed": "12465265.55"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6770044.33",
+        "exit_timing_effect_at_120_payments": "7036.31",
+        "two_additional_payments_effect_at_december_exit": "71850.23",
+        "total_october_to_december_effect": "78886.54"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "bond",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12143626.75",
+          "base_after_tax_real": "6780937.75",
+          "base_real_shortfall": "2219062.25",
+          "base_monthly_max_drawdown": {
+            "percent": "9.4645",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42570,
+            "increase_over_base_sip": 17570,
+            "preceding_sip": 42569,
+            "cash_at_crossing": "16117757.1859021218844004918745560034987113",
+            "cash_at_preceding_sip": "16117510.1455377767440940764010248723371406",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000071.43",
+            "total_contributed": "12341473.98"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12363015.53",
+          "base_after_tax_real": "6836725.11",
+          "base_real_shortfall": "2163274.89",
+          "base_monthly_max_drawdown": {
+            "percent": "9.4645",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41789,
+            "increase_over_base_sip": 16789,
+            "preceding_sip": 41788,
+            "cash_at_crossing": "16275001.1397153275846016470111976506925006",
+            "cash_at_preceding_sip": "16274769.5892796727944913684480645327921380",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000046.03",
+            "total_contributed": "12408888.25"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6764909.76",
+        "exit_timing_effect_at_120_payments": "-16027.99",
+        "two_additional_payments_effect_at_december_exit": "71815.34",
+        "total_october_to_december_effect": "55787.36"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "bond",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12166582.20",
+          "base_after_tax_real": "6793755.96",
+          "base_real_shortfall": "2206244.04",
+          "base_monthly_max_drawdown": {
+            "percent": "14.8938",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42683,
+            "increase_over_base_sip": 17683,
+            "preceding_sip": 42682,
+            "cash_at_crossing": "16117735.6162147104079751015965708963980935",
+            "cash_at_preceding_sip": "16117488.3288383293477244016175053165631696",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000059.38",
+            "total_contributed": "12363085.13"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12412896.26",
+          "base_after_tax_real": "6864309.06",
+          "base_real_shortfall": "2135690.94",
+          "base_monthly_max_drawdown": {
+            "percent": "14.8938",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41740,
+            "increase_over_base_sip": 16740,
+            "preceding_sip": 41739,
+            "cash_at_crossing": "16275065.0083483024827856777549941976128372",
+            "cash_at_preceding_sip": "16274839.6030261249845645094167686990714994",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000081.35",
+            "total_contributed": "12399262.85"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6792472.09",
+        "exit_timing_effect_at_120_payments": "-1283.86",
+        "two_additional_payments_effect_at_december_exit": "71836.97",
+        "total_october_to_december_effect": "70553.11"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "bond",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12232276.05",
+          "base_after_tax_real": "6830439.05",
+          "base_real_shortfall": "2169560.95",
+          "base_monthly_max_drawdown": {
+            "percent": "17.0276",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42427,
+            "increase_over_base_sip": 17427,
+            "preceding_sip": 42426,
+            "cash_at_crossing": "16117692.1157840898665334327375800190959629",
+            "cash_at_preceding_sip": "16117474.7744113467200959813157977231135984",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000035.09",
+            "total_contributed": "12314125.36"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12490719.31",
+          "base_after_tax_real": "6907345.06",
+          "base_real_shortfall": "2092654.94",
+          "base_monthly_max_drawdown": {
+            "percent": "17.0276",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41423,
+            "increase_over_base_sip": 16423,
+            "preceding_sip": 41422,
+            "cash_at_crossing": "16275072.9049954588533081992328575200752914",
+            "cash_at_preceding_sip": "16274847.0581291709057402086528956324936937",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000085.72",
+            "total_contributed": "12336992.46"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6835486.21",
+        "exit_timing_effect_at_120_payments": "5047.15",
+        "two_additional_payments_effect_at_december_exit": "71858.86",
+        "total_october_to_december_effect": "76906.01"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "accrual_in_net_receivables",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12086143.59",
+          "base_after_tax_real": "6748839.46",
+          "base_real_shortfall": "2251160.54",
+          "base_monthly_max_drawdown": {
+            "percent": "12.3251",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42908,
+            "increase_over_base_sip": 17908,
+            "preceding_sip": 42907,
+            "cash_at_crossing": "16117631.7596844514905198742158870798263754",
+            "cash_at_preceding_sip": "16117412.7937703485171597593736764972282237",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000001.39",
+            "total_contributed": "12406116.18"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12308450.84",
+          "base_after_tax_real": "6806550.93",
+          "base_real_shortfall": "2193449.07",
+          "base_monthly_max_drawdown": {
+            "percent": "12.3251",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42099,
+            "increase_over_base_sip": 17099,
+            "preceding_sip": 42098,
+            "cash_at_crossing": "16274935.1501647621372667563385593530030971",
+            "cash_at_preceding_sip": "16274711.4429766448904438138773053669642827",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000009.54",
+            "total_contributed": "12469783.59"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6734735.59",
+        "exit_timing_effect_at_120_payments": "-14103.87",
+        "two_additional_payments_effect_at_december_exit": "71815.34",
+        "total_october_to_december_effect": "57711.47"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "accrual_in_net_receivables",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12143923.45",
+          "base_after_tax_real": "6781103.43",
+          "base_real_shortfall": "2218896.57",
+          "base_monthly_max_drawdown": {
+            "percent": "15.9264",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42818,
+            "increase_over_base_sip": 17818,
+            "preceding_sip": 42817,
+            "cash_at_crossing": "16117666.5492047716152220297427198265729041",
+            "cash_at_preceding_sip": "16117444.1279222654336045154074534794902303",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000020.82",
+            "total_contributed": "12388903.76"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12391423.43",
+          "base_after_tax_real": "6852434.62",
+          "base_real_shortfall": "2147565.38",
+          "base_monthly_max_drawdown": {
+            "percent": "15.9264",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41863,
+            "increase_over_base_sip": 16863,
+            "preceding_sip": 41862,
+            "cash_at_crossing": "16275045.6334328434855435712741435997698397",
+            "cash_at_preceding_sip": "16274815.5393582108237117363715568927138741",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000070.64",
+            "total_contributed": "12423424.55"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6780592.12",
+        "exit_timing_effect_at_120_payments": "-511.31",
+        "two_additional_payments_effect_at_december_exit": "71842.50",
+        "total_october_to_december_effect": "71331.19"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "accrual_in_net_receivables",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12221312.56",
+          "base_after_tax_real": "6824317.10",
+          "base_real_shortfall": "2175682.90",
+          "base_monthly_max_drawdown": {
+            "percent": "17.5196",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42493,
+            "increase_over_base_sip": 17493,
+            "preceding_sip": 42492,
+            "cash_at_crossing": "16117687.0174821597308348378224677712095916",
+            "cash_at_preceding_sip": "16117456.7039855471390560189056026410239383",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000032.25",
+            "total_contributed": "12326747.80"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12480341.41",
+          "base_after_tax_real": "6901606.11",
+          "base_real_shortfall": "2098393.89",
+          "base_monthly_max_drawdown": {
+            "percent": "17.5196",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41483,
+            "increase_over_base_sip": 16483,
+            "preceding_sip": 41482,
+            "cash_at_crossing": "16275086.9936698821342844470479959701161847",
+            "cash_at_preceding_sip": "16274848.8024273666049111231858534782772728",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000093.51",
+            "total_contributed": "12348778.65"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6829747.25",
+        "exit_timing_effect_at_120_payments": "5430.15",
+        "two_additional_payments_effect_at_december_exit": "71858.86",
+        "total_october_to_december_effect": "77289.00"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "market_value_includes_accrual",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12143952.15",
+          "base_after_tax_real": "6781119.45",
+          "base_real_shortfall": "2218880.55",
+          "base_monthly_max_drawdown": {
+            "percent": "12.2929",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42603,
+            "increase_over_base_sip": 17603,
+            "preceding_sip": 42602,
+            "cash_at_crossing": "16117679.7955844869999130019346310859025543",
+            "cash_at_preceding_sip": "16117449.8870545348012908240952399670030932",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000028.21",
+            "total_contributed": "12347785.20"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12366638.16",
+          "base_after_tax_real": "6838728.41",
+          "base_real_shortfall": "2161271.59",
+          "base_monthly_max_drawdown": {
+            "percent": "12.2929",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41803,
+            "increase_over_base_sip": 16803,
+            "preceding_sip": 41802,
+            "cash_at_crossing": "16274944.6741233407923593768842697644280543",
+            "cash_at_preceding_sip": "16274707.4811935445120984698877844717871949",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000014.81",
+            "total_contributed": "12411638.36"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6766913.07",
+        "exit_timing_effect_at_120_payments": "-14206.38",
+        "two_additional_payments_effect_at_december_exit": "71815.34",
+        "total_october_to_december_effect": "57608.96"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "market_value_includes_accrual",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12167046.88",
+          "base_after_tax_real": "6794015.43",
+          "base_real_shortfall": "2205984.57",
+          "base_monthly_max_drawdown": {
+            "percent": "15.9064",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42695,
+            "increase_over_base_sip": 17695,
+            "preceding_sip": 42694,
+            "cash_at_crossing": "16117742.5456080350065376290590959910393081",
+            "cash_at_preceding_sip": "16117519.7472791891348152895249574294361112",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000063.25",
+            "total_contributed": "12365380.12"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12414698.36",
+          "base_after_tax_real": "6865305.61",
+          "base_real_shortfall": "2134694.39",
+          "base_monthly_max_drawdown": {
+            "percent": "15.9064",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41744,
+            "increase_over_base_sip": 16744,
+            "preceding_sip": 41743,
+            "cash_at_crossing": "16275095.8738254079919180316688186753674978",
+            "cash_at_preceding_sip": "16274865.4002248946214035100739001479541426",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000098.42",
+            "total_contributed": "12400048.60"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6793463.11",
+        "exit_timing_effect_at_120_payments": "-552.31",
+        "two_additional_payments_effect_at_december_exit": "71842.50",
+        "total_october_to_december_effect": "71290.19"
+      }
+    },
+    {
+      "scenario": "joint_shock_october",
+      "route": "market_value_includes_accrual",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12232874.27",
+          "base_after_tax_real": "6830773.10",
+          "base_real_shortfall": "2169226.90",
+          "base_monthly_max_drawdown": {
+            "percent": "17.5081",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 42432,
+            "increase_over_base_sip": 17432,
+            "preceding_sip": 42431,
+            "cash_at_crossing": "16117824.6215067542395949219606122046541487",
+            "cash_at_preceding_sip": "16117594.1194869718027636904443109672082336",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000109.08",
+            "total_contributed": "12315081.61"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "12491978.88",
+          "base_after_tax_real": "6908041.60",
+          "base_real_shortfall": "2091958.40",
+          "base_monthly_max_drawdown": {
+            "percent": "17.5081",
+            "on": "2034-10-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 41423,
+            "increase_over_base_sip": 16423,
+            "preceding_sip": 41422,
+            "cash_at_crossing": "16274955.0110000774059564340917452487773032",
+            "cash_at_preceding_sip": "16274726.6299946215222417668834368467596968",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000020.52",
+            "total_contributed": "12336992.46"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "6836182.75",
+        "exit_timing_effect_at_120_payments": "5409.65",
+        "two_additional_payments_effect_at_december_exit": "71858.86",
+        "total_october_to_december_effect": "77268.50"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "lic",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12882412.07",
+          "base_after_tax_real": "7193471.61",
+          "base_real_shortfall": "1806528.39",
+          "base_monthly_max_drawdown": {
+            "percent": "9.2591",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 39114,
+            "increase_over_base_sip": 14114,
+            "preceding_sip": 39113,
+            "cash_at_crossing": "16117772.4148224927504419871265250848501429",
+            "cash_at_preceding_sip": "16117543.5262469340750292539699423841444091",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000079.93",
+            "total_contributed": "11680517.11"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13128987.95",
+          "base_after_tax_real": "7260306.46",
+          "base_real_shortfall": "1739693.54",
+          "base_monthly_max_drawdown": {
+            "percent": "9.3286",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 38337,
+            "increase_over_base_sip": 13337,
+            "preceding_sip": 38336,
+            "cash_at_crossing": "16274941.8191028507496766698490671165668065",
+            "cash_at_preceding_sip": "16274700.1924844060767853822705369013660331",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000013.23",
+            "total_contributed": "11730789.17"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7188702.87",
+        "exit_timing_effect_at_120_payments": "-4768.74",
+        "two_additional_payments_effect_at_december_exit": "71603.59",
+        "total_october_to_december_effect": "66834.85"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "lic",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13655016.49",
+          "base_after_tax_real": "7624889.89",
+          "base_real_shortfall": "1375110.11",
+          "base_monthly_max_drawdown": {
+            "percent": "7.9971",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34979,
+            "increase_over_base_sip": 9979,
+            "preceding_sip": 34978,
+            "cash_at_crossing": "16117654.4826939582959199663004270606097905",
+            "cash_at_preceding_sip": "16117412.6258801695342669468510240117146771",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000014.08",
+            "total_contributed": "10889702.10"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13927229.01",
+          "base_after_tax_real": "7701732.31",
+          "base_real_shortfall": "1298267.69",
+          "base_monthly_max_drawdown": {
+            "percent": "8.0471",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34228,
+            "increase_over_base_sip": 9228,
+            "preceding_sip": 34227,
+            "cash_at_crossing": "16275176.9474830915109813803653968211336439",
+            "cash_at_preceding_sip": "16274913.9007713871638204410261900466135052",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000143.26",
+            "total_contributed": "10923631.26"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7630006.54",
+        "exit_timing_effect_at_120_payments": "5116.65",
+        "two_additional_payments_effect_at_december_exit": "71725.77",
+        "total_october_to_december_effect": "76842.43"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "lic",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14083723.27",
+          "base_after_tax_real": "7864277.51",
+          "base_real_shortfall": "1135722.49",
+          "base_monthly_max_drawdown": {
+            "percent": "7.4098",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33082,
+            "increase_over_base_sip": 8082,
+            "preceding_sip": 33081,
+            "cash_at_crossing": "16117826.4240737605217690498863069302970657",
+            "cash_at_preceding_sip": "16117574.8542301132640434058434217427541821",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000110.09",
+            "total_contributed": "10526902.57"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14369398.07",
+          "base_after_tax_real": "7946251.00",
+          "base_real_shortfall": "1053749.00",
+          "base_monthly_max_drawdown": {
+            "percent": "7.4556",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32342,
+            "increase_over_base_sip": 7342,
+            "preceding_sip": 32341,
+            "cash_at_crossing": "16275055.5823654993194452020111310137187156",
+            "cash_at_preceding_sip": "16274795.7153274860193359548145767864709005",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000076.14",
+            "total_contributed": "10553151.87"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7874457.72",
+        "exit_timing_effect_at_120_payments": "10180.21",
+        "two_additional_payments_effect_at_december_exit": "71793.29",
+        "total_october_to_december_effect": "81973.49"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "bond",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13044755.73",
+          "base_after_tax_real": "7284123.47",
+          "base_real_shortfall": "1715876.53",
+          "base_monthly_max_drawdown": {
+            "percent": "4.1847",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37796,
+            "increase_over_base_sip": 12796,
+            "preceding_sip": 37795,
+            "cash_at_crossing": "16117684.3111077330248277966588078817972982",
+            "cash_at_preceding_sip": "16117431.2608129282013195304676112718276336",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000030.74",
+            "total_contributed": "11428450.80"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13275523.69",
+          "base_after_tax_real": "7341340.46",
+          "base_real_shortfall": "1658659.54",
+          "base_monthly_max_drawdown": {
+            "percent": "4.2982",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 37138,
+            "increase_over_base_sip": 12138,
+            "preceding_sip": 37137,
+            "cash_at_crossing": "16275117.6555103882330882073867720583556068",
+            "cash_at_preceding_sip": "16274878.2494513017918238837622601892908202",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000110.47",
+            "total_contributed": "11495261.71"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7269567.35",
+        "exit_timing_effect_at_120_payments": "-14556.12",
+        "two_additional_payments_effect_at_december_exit": "71773.11",
+        "total_october_to_december_effect": "57216.99"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "bond",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13816334.95",
+          "base_after_tax_real": "7714969.27",
+          "base_real_shortfall": "1285030.73",
+          "base_monthly_max_drawdown": {
+            "percent": "5.4218",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34616,
+            "increase_over_base_sip": 9616,
+            "preceding_sip": 34615,
+            "cash_at_crossing": "16117769.5213569714763762368418539260341244",
+            "cash_at_preceding_sip": "16117521.5099416427754111461311922137872452",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000078.32",
+            "total_contributed": "10820278.68"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14083644.89",
+          "base_after_tax_real": "7788230.01",
+          "base_real_shortfall": "1211769.99",
+          "base_monthly_max_drawdown": {
+            "percent": "5.4931",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33906,
+            "increase_over_base_sip": 8906,
+            "preceding_sip": 33905,
+            "cash_at_crossing": "16275030.3204536036384536400799491778206820",
+            "cash_at_preceding_sip": "16274777.2737418972863152499144260900088374",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000062.17",
+            "total_contributed": "10860378.69"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7716429.74",
+        "exit_timing_effect_at_120_payments": "1460.47",
+        "two_additional_payments_effect_at_december_exit": "71800.27",
+        "total_october_to_december_effect": "73260.74"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "bond",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14122276.04",
+          "base_after_tax_real": "7885805.18",
+          "base_real_shortfall": "1114194.82",
+          "base_monthly_max_drawdown": {
+            "percent": "6.4382",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32909,
+            "increase_over_base_sip": 7909,
+            "preceding_sip": 32908,
+            "cash_at_crossing": "16117784.2320300262620384424867419057994882",
+            "cash_at_preceding_sip": "16117542.6621863790043127984438567182566041",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000086.53",
+            "total_contributed": "10493816.47"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14404872.65",
+          "base_after_tax_real": "7965868.38",
+          "base_real_shortfall": "1034131.62",
+          "base_monthly_max_drawdown": {
+            "percent": "6.4933",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32189,
+            "increase_over_base_sip": 7189,
+            "preceding_sip": 32188,
+            "cash_at_crossing": "16274943.8945729393861431873464042863450035",
+            "cash_at_preceding_sip": "16274694.0275349260860339401498500590971888",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000014.38",
+            "total_contributed": "10523097.08"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7894049.03",
+        "exit_timing_effect_at_120_payments": "8243.86",
+        "two_additional_payments_effect_at_december_exit": "71819.35",
+        "total_october_to_december_effect": "80063.20"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "accrual_in_net_receivables",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12909824.74",
+          "base_after_tax_real": "7208778.70",
+          "base_real_shortfall": "1791221.30",
+          "base_monthly_max_drawdown": {
+            "percent": "8.9755",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 38962,
+            "increase_over_base_sip": 13962,
+            "preceding_sip": 38961,
+            "cash_at_crossing": "16117785.4117801706276433044787153570526450",
+            "cash_at_preceding_sip": "16117544.0621595930314867471066046082972451",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000087.19",
+            "total_contributed": "11651447.25"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13143021.21",
+          "base_after_tax_real": "7268066.83",
+          "base_real_shortfall": "1731933.17",
+          "base_monthly_max_drawdown": {
+            "percent": "9.0075",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 38257,
+            "increase_over_base_sip": 13257,
+            "preceding_sip": 38256,
+            "cash_at_crossing": "16274942.8229812157459351503876204952153002",
+            "cash_at_preceding_sip": "16274694.0201404892389150457720015486846310",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000013.78",
+            "total_contributed": "11715074.25"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7196293.72",
+        "exit_timing_effect_at_120_payments": "-12484.99",
+        "two_additional_payments_effect_at_december_exit": "71773.11",
+        "total_october_to_december_effect": "59288.12"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "accrual_in_net_receivables",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13666323.51",
+          "base_after_tax_real": "7631203.67",
+          "base_real_shortfall": "1368796.33",
+          "base_monthly_max_drawdown": {
+            "percent": "7.8873",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34924,
+            "increase_over_base_sip": 9924,
+            "preceding_sip": 34923,
+            "cash_at_crossing": "16117635.7885115707078973027872971912477974",
+            "cash_at_preceding_sip": "16117387.0030496114499285392575175925395731",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000003.64",
+            "total_contributed": "10879183.40"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13933337.76",
+          "base_after_tax_real": "7705110.44",
+          "base_real_shortfall": "1294889.56",
+          "base_monthly_max_drawdown": {
+            "percent": "7.9214",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34198,
+            "increase_over_base_sip": 9198,
+            "preceding_sip": 34197,
+            "cash_at_crossing": "16274928.1396712152595875039345118603581077",
+            "cash_at_preceding_sip": "16274671.3342468548861242521988622548516162",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000005.66",
+            "total_contributed": "10917738.17"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7633315.70",
+        "exit_timing_effect_at_120_payments": "2112.04",
+        "two_additional_payments_effect_at_december_exit": "71794.74",
+        "total_october_to_december_effect": "73906.78"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "accrual_in_net_receivables",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14089432.94",
+          "base_after_tax_real": "7867465.77",
+          "base_real_shortfall": "1132534.23",
+          "base_monthly_max_drawdown": {
+            "percent": "7.3569",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33055,
+            "increase_over_base_sip": 8055,
+            "preceding_sip": 33054,
+            "cash_at_crossing": "16117632.4960060235069785019104759514840073",
+            "cash_at_preceding_sip": "16117379.0590843705869544127361330916576191",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000001.80",
+            "total_contributed": "10521738.84"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14372509.16",
+          "base_after_tax_real": "7947971.43",
+          "base_real_shortfall": "1052028.57",
+          "base_monthly_max_drawdown": {
+            "percent": "7.3949",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32328,
+            "increase_over_base_sip": 7328,
+            "preceding_sip": 32327,
+            "cash_at_crossing": "16274981.4955832073724886983791729637298899",
+            "cash_at_preceding_sip": "16274719.7491888660592282949843973209888987",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000035.17",
+            "total_contributed": "10550401.76"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7876146.55",
+        "exit_timing_effect_at_120_payments": "8680.79",
+        "two_additional_payments_effect_at_december_exit": "71824.88",
+        "total_october_to_december_effect": "80505.66"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "market_value_includes_accrual",
+      "allocation": "defensive",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "12965873.16",
+          "base_after_tax_real": "7240075.85",
+          "base_real_shortfall": "1759924.15",
+          "base_monthly_max_drawdown": {
+            "percent": "9.1315",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 38697,
+            "increase_over_base_sip": 13697,
+            "preceding_sip": 38696,
+            "cash_at_crossing": "16117645.9485947853860257733661185296608137",
+            "cash_at_preceding_sip": "16117415.1835285250108496594042759318104124",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 16,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000009.31",
+            "total_contributed": "11600766.24"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13199436.56",
+          "base_after_tax_real": "7299264.41",
+          "base_real_shortfall": "1700735.59",
+          "base_monthly_max_drawdown": {
+            "percent": "9.1616",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 38001,
+            "increase_over_base_sip": 13001,
+            "preceding_sip": 38000,
+            "cash_at_crossing": "16275118.1701055885735311304866367877997354",
+            "cash_at_preceding_sip": "16274868.4341850396736072493953720023654179",
+            "anchor_low_sip": 35000,
+            "anchor_high_sip": 45000,
+            "tested_levels": 17,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000110.75",
+            "total_contributed": "11664786.48"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7227496.83",
+        "exit_timing_effect_at_120_payments": "-12579.02",
+        "two_additional_payments_effect_at_december_exit": "71767.58",
+        "total_october_to_december_effect": "59188.56"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "market_value_includes_accrual",
+      "allocation": "diversified",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "13688196.87",
+          "base_after_tax_real": "7643417.64",
+          "base_real_shortfall": "1356582.36",
+          "base_monthly_max_drawdown": {
+            "percent": "7.9533",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34826,
+            "increase_over_base_sip": 9826,
+            "preceding_sip": 34825,
+            "cash_at_crossing": "16117629.5108603593283844852825141348454976",
+            "cash_at_preceding_sip": "16117400.9976689519458154600204003406881756",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000000.14",
+            "total_contributed": "10860440.99"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "13955347.89",
+          "base_after_tax_real": "7717282.01",
+          "base_real_shortfall": "1282717.99",
+          "base_monthly_max_drawdown": {
+            "percent": "7.9866",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 34104,
+            "increase_over_base_sip": 9104,
+            "preceding_sip": 34103,
+            "cash_at_crossing": "16275155.8751573289148552007675568807612862",
+            "cash_at_preceding_sip": "16274894.1000539495030858483093975558211940",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000131.60",
+            "total_contributed": "10899273.13"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7645487.27",
+        "exit_timing_effect_at_120_payments": "2069.63",
+        "two_additional_payments_effect_at_december_exit": "71794.74",
+        "total_october_to_december_effect": "73864.37"
+      }
+    },
+    {
+      "scenario": "cost_and_tax_stress",
+      "route": "market_value_includes_accrual",
+      "allocation": "growth",
+      "inflation": "0.06",
+      "exits": [
+        {
+          "payments": 120,
+          "end": "2036-10-31",
+          "base_total_contributed": "8981227.38",
+          "base_after_tax_nominal": "14100364.63",
+          "base_after_tax_real": "7873569.96",
+          "base_real_shortfall": "1126430.04",
+          "base_monthly_max_drawdown": {
+            "percent": "7.3898",
+            "on": "2036-10-31"
+          },
+          "nominalized_floor": "16117629.26888568259584000000",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 33008,
+            "increase_over_base_sip": 8008,
+            "preceding_sip": 33007,
+            "cash_at_crossing": "16117661.7956205812380448750650352406950590",
+            "cash_at_preceding_sip": "16117408.1733021743390825761120547669031969",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000018.16",
+            "total_contributed": "10512750.13"
+          }
+        },
+        {
+          "payments": 122,
+          "end": "2036-12-31",
+          "base_total_contributed": "9110914.50",
+          "base_after_tax_nominal": "14383514.23",
+          "base_after_tax_real": "7954057.21",
+          "base_real_shortfall": "1045942.79",
+          "base_monthly_max_drawdown": {
+            "percent": "7.4273",
+            "on": "2036-12-31"
+          },
+          "nominalized_floor": "16274917.8955772627772854476674477419052012",
+          "break_even": {
+            "status": "VERIFIED_ADJACENT_CROSSING",
+            "starting_sip": 32282,
+            "increase_over_base_sip": 7282,
+            "preceding_sip": 32281,
+            "cash_at_crossing": "16274936.3821291622647241709854748333408591",
+            "cash_at_preceding_sip": "16274674.4491188564728830122955700228191377",
+            "anchor_low_sip": 25000,
+            "anchor_high_sip": 35000,
+            "tested_levels": 15,
+            "decreases_between_tested_levels": 0,
+            "real_at_crossing": "9000010.22",
+            "total_contributed": "10541365.68"
+          }
+        }
+      ],
+      "base_sip_exit_comparison": {
+        "december_real_with_only_120_payments": "7882232.33",
+        "exit_timing_effect_at_120_payments": "8662.37",
+        "two_additional_payments_effect_at_december_exit": "71824.88",
+        "total_october_to_december_effect": "80487.25"
+      }
+    }
+  ]
+}

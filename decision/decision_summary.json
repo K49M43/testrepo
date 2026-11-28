@@ -1,0 +1,383 @@
+{
+  "id": "G6.3-WP4-SHORTLIST-2026-11-28",
+  "decision_status": "NO_GO",
+  "live_quote": "DEFERRED",
+  "paid_silver_history": "DEFERRED",
+  "rbi_tbill_payment_timing": "OPEN",
+  "investment_authorization": "NO_GO",
+  "scope": "Audited conditional research shortlist",
+  "probability_qualified": false,
+  "executable_shortlist": false,
+  "separate_reviewer_signoff": "OPEN",
+  "floor_real_inr": "9000000",
+  "stretch_real_inr": "10000000",
+  "candidate_screen_rows": 14,
+  "sovereign_routes": [
+    "lic",
+    "bond",
+    "accrual_in_net_receivables",
+    "market_value_includes_accrual"
+  ],
+  "verification": {
+    "paired": 72,
+    "funding_shortfalls": 144,
+    "sip_crossings": 144,
+    "tested_sip_levels": 2396,
+    "original_forward": 84,
+    "original_historical": 23
+  },
+  "funding_budgets": {
+    "defensive": {
+      "weights": {
+        "equity": "0.35",
+        "gilt": "0.50",
+        "gold": "0.15"
+      },
+      "initial_inr": {
+        "equity": "1470000.00",
+        "gilt": "2100000.00",
+        "gold": "630000.00"
+      },
+      "starting_sip_inr": {
+        "equity": "8750.00",
+        "gilt": "12500.00",
+        "gold": "3750.00"
+      },
+      "second_year_sip_inr": {
+        "equity": "9625.0000",
+        "gilt": "13750.0000",
+        "gold": "4125.0000"
+      }
+    },
+    "diversified": {
+      "weights": {
+        "equity": "0.65",
+        "gilt": "0.20",
+        "gold": "0.15"
+      },
+      "initial_inr": {
+        "equity": "2730000.00",
+        "gilt": "840000.00",
+        "gold": "630000.00"
+      },
+      "starting_sip_inr": {
+        "equity": "16250.00",
+        "gilt": "5000.00",
+        "gold": "3750.00"
+      },
+      "second_year_sip_inr": {
+        "equity": "17875.0000",
+        "gilt": "5500.0000",
+        "gold": "4125.0000"
+      }
+    },
+    "growth": {
+      "weights": {
+        "equity": "0.80",
+        "gilt": "0.10",
+        "gold": "0.10"
+      },
+      "initial_inr": {
+        "equity": "3360000.00",
+        "gilt": "420000.00",
+        "gold": "420000.00"
+      },
+      "starting_sip_inr": {
+        "equity": "20000.00",
+        "gilt": "2500.00",
+        "gold": "2500.00"
+      },
+      "second_year_sip_inr": {
+        "equity": "22000.0000",
+        "gilt": "2750.0000",
+        "gold": "2750.0000"
+      }
+    }
+  },
+  "exit_metrics": {
+    "120": {
+      "defensive": {
+        "reference_nominal_after_tax_inr": [
+          "13020153.53",
+          "13141813.11"
+        ],
+        "reference_real_after_tax_inr": [
+          "7270385.73",
+          "7338319.80"
+        ],
+        "reference_stretch_shortfall_inr": [
+          "2661680.20",
+          "2729614.27"
+        ],
+        "reference_sip_inr": [
+          37355,
+          37967
+        ],
+        "late_equity_shock_sip_inr": [
+          44666,
+          45729
+        ],
+        "worst_named_ending_wealth": {
+          "scenario": "low_growth_high_inflation",
+          "route": "lic",
+          "real_inr": "5063053.74",
+          "floor_shortfall_inr": "3936946.26"
+        },
+        "worst_named_drawdown": {
+          "scenario": "late_equity_shock",
+          "route": "market_value_includes_accrual",
+          "percent": "16.6318"
+        },
+        "max_same_case_regret": {
+          "scenario": "reference",
+          "route": "lic",
+          "real_inr": "695675.87"
+        },
+        "max_regret_without_late_equity_shock_inr": "695675.87"
+      },
+      "diversified": {
+        "reference_nominal_after_tax_inr": [
+          "13855192.71",
+          "13903610.52"
+        ],
+        "reference_real_after_tax_inr": [
+          "7736667.24",
+          "7763703.49"
+        ],
+        "reference_stretch_shortfall_inr": [
+          "2236296.51",
+          "2263332.76"
+        ],
+        "reference_sip_inr": [
+          33891,
+          34115
+        ],
+        "late_equity_shock_sip_inr": [
+          48186,
+          48446
+        ],
+        "worst_named_ending_wealth": {
+          "scenario": "low_growth_high_inflation",
+          "route": "lic",
+          "real_inr": "5146731.04",
+          "floor_shortfall_inr": "3853268.96"
+        },
+        "worst_named_drawdown": {
+          "scenario": "late_equity_shock",
+          "route": "market_value_includes_accrual",
+          "percent": "22.3795"
+        },
+        "max_same_case_regret": {
+          "scenario": "late_equity_shock",
+          "route": "bond",
+          "real_inr": "282162.88"
+        },
+        "max_regret_without_late_equity_shock_inr": "239387.62"
+      },
+      "growth": {
+        "reference_nominal_after_tax_inr": [
+          "14266003.06",
+          "14289947.50"
+        ],
+        "reference_real_after_tax_inr": [
+          "7966061.60",
+          "7979432.05"
+        ],
+        "reference_stretch_shortfall_inr": [
+          "2020567.95",
+          "2033938.40"
+        ],
+        "reference_sip_inr": [
+          32218,
+          32324
+        ],
+        "late_equity_shock_sip_inr": [
+          49817,
+          49953
+        ],
+        "worst_named_ending_wealth": {
+          "scenario": "low_growth_high_inflation",
+          "route": "lic",
+          "real_inr": "5206102.13",
+          "floor_shortfall_inr": "3793897.87"
+        },
+        "worst_named_drawdown": {
+          "scenario": "late_equity_shock",
+          "route": "market_value_includes_accrual",
+          "percent": "25.3994"
+        },
+        "max_same_case_regret": {
+          "scenario": "late_equity_shock",
+          "route": "bond",
+          "real_inr": "399348.78"
+        },
+        "max_regret_without_late_equity_shock_inr": "106635.29"
+      }
+    },
+    "122": {
+      "defensive": {
+        "reference_nominal_after_tax_inr": [
+          "13268605.44",
+          "13373470.29"
+        ],
+        "reference_real_after_tax_inr": [
+          "7337514.68",
+          "7395504.75"
+        ],
+        "reference_stretch_shortfall_inr": [
+          "2604495.25",
+          "2662485.32"
+        ],
+        "reference_sip_inr": [
+          36706,
+          37214
+        ],
+        "late_equity_shock_sip_inr": [
+          44120,
+          44771
+        ],
+        "worst_named_ending_wealth": {
+          "scenario": "low_growth_high_inflation",
+          "route": "lic",
+          "real_inr": "5082239.97",
+          "floor_shortfall_inr": "3917760.03"
+        },
+        "worst_named_drawdown": {
+          "scenario": "late_equity_shock",
+          "route": "market_value_includes_accrual",
+          "percent": "15.9561"
+        },
+        "max_same_case_regret": {
+          "scenario": "reference",
+          "route": "lic",
+          "real_inr": "710810.79"
+        },
+        "max_regret_without_late_equity_shock_inr": "710810.79"
+      },
+      "diversified": {
+        "reference_nominal_after_tax_inr": [
+          "14130045.51",
+          "14171744.90"
+        ],
+        "reference_real_after_tax_inr": [
+          "7813889.47",
+          "7836949.16"
+        ],
+        "reference_stretch_shortfall_inr": [
+          "2163050.84",
+          "2186110.53"
+        ],
+        "reference_sip_inr": [
+          33196,
+          33381
+        ],
+        "late_equity_shock_sip_inr": [
+          47089,
+          47303
+        ],
+        "worst_named_ending_wealth": {
+          "scenario": "low_growth_high_inflation",
+          "route": "lic",
+          "real_inr": "5167044.76",
+          "floor_shortfall_inr": "3832955.24"
+        },
+        "worst_named_drawdown": {
+          "scenario": "late_equity_shock",
+          "route": "market_value_includes_accrual",
+          "percent": "21.6353"
+        },
+        "max_same_case_regret": {
+          "scenario": "late_equity_shock",
+          "route": "bond",
+          "real_inr": "268983.94"
+        },
+        "max_regret_without_late_equity_shock_inr": "244518.69"
+      },
+      "growth": {
+        "reference_nominal_after_tax_inr": [
+          "14553981.80",
+          "14574576.25"
+        ],
+        "reference_real_after_tax_inr": [
+          "8048325.47",
+          "8059714.16"
+        ],
+        "reference_stretch_shortfall_inr": [
+          "1940285.84",
+          "1951674.53"
+        ],
+        "reference_sip_inr": [
+          31513,
+          31650
+        ],
+        "late_equity_shock_sip_inr": [
+          48593,
+          48705
+        ],
+        "worst_named_ending_wealth": {
+          "scenario": "low_growth_high_inflation",
+          "route": "lic",
+          "real_inr": "5227262.25",
+          "floor_shortfall_inr": "3772737.75"
+        },
+        "worst_named_drawdown": {
+          "scenario": "late_equity_shock",
+          "route": "market_value_includes_accrual",
+          "percent": "24.6330"
+        },
+        "max_same_case_regret": {
+          "scenario": "late_equity_shock",
+          "route": "bond",
+          "real_inr": "380184.16"
+        },
+        "max_regret_without_late_equity_shock_inr": "97481.23"
+      }
+    }
+  },
+  "december_leaders_by_objective": {
+    "smallest_worst_named_drawdown": "defensive",
+    "smallest_worst_same_case_regret": "diversified",
+    "largest_reference_floor_progress": "growth",
+    "smallest_worst_regret_without_late_shock": "growth"
+  },
+  "silver_nav_diagnostic": {
+    "lic": {
+      "real_wealth_inr": "58363.74",
+      "drawdown_pp": "4.6456"
+    },
+    "sbi": {
+      "real_wealth_inr": "58363.75",
+      "drawdown_pp": "4.5568"
+    }
+  },
+  "sources": [
+    {
+      "path": "research/g6_3/2026-11-27-wp3-allocation-stress/protocol_v1.json",
+      "sha256_lf": "50b944c892b097032ab5ca3222e74486d9b9015b2d49abf16932f2b5515cc1b0"
+    },
+    {
+      "path": "research/g6_3/2026-11-27-wp3-allocation-stress/results_v1.json",
+      "sha256_lf": "8e3893be5f482a1fdcdd2942b27108569927574419880f2870792725c3792a72"
+    },
+    {
+      "path": "research/g6_3/2026-11-28-wp3-exit-sip/protocol_v1.json",
+      "sha256_lf": "f8e7f6ef4caf6c4d9b8502774be743fc2bf15bd34b5ab9b504e0689af041789d"
+    },
+    {
+      "path": "research/g6_3/2026-11-28-wp3-exit-sip/results_v1.json",
+      "sha256_lf": "193e09e556098d069846923ef78303c8a44c8164a9545880a9701ff2254f4939"
+    },
+    {
+      "path": "research/stage512/2026-11-04/g3_outcome_contract_v1.json",
+      "sha256_lf": "9723efd8e5c29b06c78fe813a6d4649e12f5be73cf066ddd4aa4ea607bb75873"
+    },
+    {
+      "path": "research/g6_3/2026-11-27-exact-date-coverage/coverage_v1.json",
+      "sha256_lf": "9950b5cd6ff107d28d7d8d63fd5e947528577c9d5cc257ec12650f7c2bb51158"
+    },
+    {
+      "path": "decision/audit_g6_3_wp4_shortlist.py",
+      "sha256_lf": "b0ca4bdd996d6c987e824d71d7a6935c2140a9cba12b6e6f9c8dad75ba95eace"
+    }
+  ]
+}
