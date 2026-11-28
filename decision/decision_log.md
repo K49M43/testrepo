@@ -54,3 +54,7 @@ The [dated reconciliation](../research/g6_3/2026-11-27-wp2-dated/README.md) exer
 ## 2026-11-27 — Compare three allocations under a frozen stress protocol
 
 The [WP3 comparison](../research/g6_3/2026-11-27-wp3-allocation-stress/README.md) adds 84 forward cases and 23 exact-date NAV replays. Growth leads the reference paths at ₹79.66–₹79.79 lakh real. Defensive leads after a late equity shock, with ₹64.98–₹66.04 lakh real versus ₹62.00–₹62.13 lakh for growth. The risk trade-off is conditional on instrument, stress and exit. Keep all three mixes in research, retain both SBI accrual cases, and require additional statistical assurance for probabilities and further evidence for execution. Investment authorization remains **NO-GO**.
+
+## 2026-11-28 — Compare October and December exits and solve the SIP hurdle
+
+The [paired exit and SIP audit](../research/g6_3/2026-11-28-wp3-exit-sip/README.md) verifies 144 adjacent whole-rupee SIP crossings across six scenarios. With ₹42 lakh upfront and the 10% step-up, the December reference requires ₹31,513–₹31,650 for growth, ₹33,196–₹33,381 for diversified, and ₹36,706–₹37,214 for defensive. The late equity shock requires less funding in the defensive mix and increases the growth hurdle to ₹48,593–₹48,705. In low growth and 8% inflation, the two-month extension alone makes real wealth lower at unchanged contribution count. These thresholds quantify conditional feasibility. Statistical calibration and personal execution remain open, and investment authorization remains **NO-GO**.

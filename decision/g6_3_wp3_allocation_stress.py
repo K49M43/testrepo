@@ -3,12 +3,15 @@ from __future__ import annotations
 
 import argparse
 import json
+from dataclasses import dataclass
 from datetime import date, timedelta
 from decimal import localcontext
 from functools import cache
 from pathlib import Path
+from typing import Callable
 
 from audit_g6_3_exact_date_coverage import load_marks, provenance
+from g3_goal_hurdle import CashflowSchedule
 from g6_3_wp2_dated import (
     ACCRUAL_CASES, AUCTION, BASE_INPUT, CASHFLOW_PATH, CONTRACT_PATH, COVERAGE, DEFAULT_SCHEDULE_PATH,
     D, IDS, INPUT as WP2_INPUT, ONE, ROOT, SBI_HOLDINGS, SOVEREIGN_INPUT, ZERO, Policy, bond_terms,
@@ -22,6 +25,17 @@ PROTOCOL = DIR / "protocol_v1.json"
 RESULTS = DIR / "results_v1.json"
 FROZEN_PROTOCOL_COMMIT = "9cb2a3b543f1fa94d7cdc85e957d424383132510"
 RESIDUAL = D("0.00000001")
+
+
+@dataclass(frozen=True)
+class StressModel:
+    protocol: dict
+    schedule: CashflowSchedule
+    coverage: dict
+    series: dict
+    costs: dict
+    model_policy: Callable
+    forward_market: Callable
 
 
 def portfolio_weights(mix, gilt):
@@ -132,7 +146,7 @@ def track(case, funding, weights, policy, marks, maturities, bond, costs, inflat
             "trace_events": len(actual["trace"])}
 
 
-def build():
+def load_stress_model():
     protocol, base, cfg, coverage = map(read, (PROTOCOL, BASE_INPUT, WP2_INPUT, COVERAGE))
     contract, terms, holdings = map(read, (CONTRACT_PATH, SOVEREIGN_INPUT, SBI_HOLDINGS))
     schedule = read_schedule(DEFAULT_SCHEDULE_PATH)
@@ -201,12 +215,18 @@ def build():
                                     D(shock.get("sbi_initial", "1")), mat)
         return gilt, marks, maturities, bond
 
+    return StressModel(protocol, schedule, coverage, series, costs, model_policy, forward_market)
+
+
+def build():
+    model = load_stress_model()
+    protocol, schedule, costs = model.protocol, model.schedule, model.costs
     forward = []
     for scenario in protocol["forward"]:
         funding = reference_funding(schedule, scenario["payments"])
-        policy = model_policy(funding, scenario)
+        policy = model.model_policy(funding, scenario)
         for route in protocol["sovereign_routes"]:
-            gilt, marks, maturities, bond = forward_market(scenario, funding, route, policy)
+            gilt, marks, maturities, bond = model.forward_market(scenario, funding, route, policy)
             for name, mix in protocol["policies"].items():
                 forward.append(track({"scenario": scenario["id"], "route": route, "policy": name},
                                      funding, portfolio_weights(mix, gilt), policy, marks, maturities, bond,
@@ -215,8 +235,8 @@ def build():
     historical = []
     for spec in protocol["historical"]:
         funding = reference_funding(schedule, spec["interval_count"])
-        observed = matched_dates(coverage, spec, funding[0][0])
-        policy, gilt = model_policy(funding, None), spec["gilt"]
+        observed = matched_dates(model.coverage, spec, funding[0][0])
+        policy, gilt = model.model_policy(funding, None), spec["gilt"]
         allocations = dict(protocol["policies"])
         silver = protocol["silver_challenge"]
         if spec["id"] == silver["tape"]:
@@ -225,14 +245,14 @@ def build():
             allocations["diversified_silver"] = {**mix, "gold": str(D(mix["gold"]) - swap), "silver": str(swap)}
         for name, mix in allocations.items():
             weights = portfolio_weights(mix, gilt)
-            marks = {asset: {target: series[asset][obs] for (target, _), obs in zip(funding, observed)}.__getitem__
+            marks = {asset: {target: model.series[asset][obs] for (target, _), obs in zip(funding, observed)}.__getitem__
                      for asset in weights}
             case = {"scenario": spec["id"], "route": gilt, "policy": name,
                     "first_observed": observed[0].isoformat(), "last_observed": observed[-1].isoformat()}
             historical.append(track(case, funding, weights, policy, marks, {}, {}, costs, D("0.06"), historical=True))
 
     return {"id": protocol["id"], "status": "WP3_DETERMINISTIC_STRESS_ONLY", "protocol_commit": FROZEN_PROTOCOL_COMMIT,
-            "decision_grade_personal_output": False, "probability_qualified": False, **evidence,
+            "decision_grade_personal_output": False, "probability_qualified": False, **protocol["evidence"],
             "sources": [provenance(path) for path in (PROTOCOL, WP2_INPUT, BASE_INPUT, COVERAGE, CONTRACT_PATH,
                         DEFAULT_SCHEDULE_PATH, CASHFLOW_PATH, AUCTION, SBI_HOLDINGS, SOVEREIGN_INPUT,
                         Path(__file__).resolve(), ROOT / "decision/audit_g6_3_wp3_allocation_stress.py",

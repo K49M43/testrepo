@@ -51,7 +51,7 @@
     },
     {
       "path": "decision/g6_3_wp3_allocation_stress.py",
-      "sha256_normalized": "09ec4c1ea6679413f9f7096023c3cd631bc3da4e702e7e7d0fa4d87619cded5c"
+      "sha256_normalized": "417778ddeac67d45b3741a0f40ec63f5c1f365d554fd243012c7ad11707d4501"
     },
     {
       "path": "decision/audit_g6_3_wp3_allocation_stress.py",
