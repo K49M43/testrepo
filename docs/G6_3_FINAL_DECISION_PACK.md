@@ -1,5 +1,7 @@
 # G6.3 closeout decision pack — evidence-based NO-GO
 
+The [28 November conditional decision memo](../decision/2036_DECISION_MEMO.md) records the current quantitative comparison and execution blockers. This file preserves the earlier fallback closeout and its evidence history.
+
 **As of:** 2026-11-19
 **Decision state:** `NO_GO / NOT_YET_EVALUATED` for an implementable 2036 portfolio.  
 **Investment authorization:** `NO_GO`. No instrument ranking, allocation, trade, or suitability conclusion is made.

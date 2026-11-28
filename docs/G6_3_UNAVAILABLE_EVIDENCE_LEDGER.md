@@ -191,3 +191,7 @@ The [frozen stress comparison](../research/g6_3/2026-11-27-wp3-allocation-stress
 ## WP3 paired exits and SIP hurdle — 2026-11-28
 
 The [funding feasibility audit](../research/g6_3/2026-11-28-wp3-exit-sip/README.md) holds market paths and shock months fixed across two exits and separates timing from two additional SIPs. The ₹25,000 starting SIP remains below the ₹90 lakh real floor in all compared scenarios. Whole-rupee crossings are independently checked for all 144 cases. Keep both SBI accrual cases. Product access and costs, actual tax and dates, purchasing-power base, risk tolerance and probability calibration remain open. The live direct-bond quote and paid Silver ETF history remain deferred. RBI T-bill payment timing remains open, and investment authorization remains **NO-GO**.
+
+## WP4 conditional shortlist — 2026-11-28
+
+The [decision memo](../decision/2036_DECISION_MEMO.md) quantifies rupee budgets, funding hurdles, worst named outcomes and separate product gates. The [WP3 challenge](../research/g6_3/2026-11-28-wp4-shortlist/WP3_CHALLENGE.md) reproduces the paired dates and SIP checks. A conditional shortlist is available. Personal tax and dates, CPI base, drawdown tolerance, route evidence and independent sign-off remain open. The live direct-bond quote and paid Silver ETF history remain deferred. RBI T-bill payment timing stays open. G6.3 remains open and investment authorization remains **NO-GO**.

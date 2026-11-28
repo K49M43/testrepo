@@ -24,6 +24,9 @@ on:
       - 'decision/audit_g6_3_wp3_allocation_stress.py'
       - 'decision/g6_3_wp3_exit_sip.py'
       - 'decision/audit_g6_3_wp3_exit_sip.py'
+      - 'decision/audit_g6_3_wp4_shortlist.py'
+      - 'decision/2036_DECISION_MEMO.md'
+      - 'decision/decision_summary.json'
       - 'decision/after_tax_event_ledger.py'
       - 'decision/capital_gain_loss_schedule.py'
       - 'decision/g6_2_full_horizon_bridge.py'
@@ -43,6 +46,7 @@ on:
       - 'research/g6_3/2026-11-27-wp2-dated/**'
       - 'research/g6_3/2026-11-27-wp3-allocation-stress/**'
       - 'research/g6_3/2026-11-28-wp3-exit-sip/**'
+      - 'research/g6_3/2026-11-28-wp4-shortlist/**'
       - 'docs/G6_3_SOURCE_COVERAGE_AUDIT.md'
       - '.github/workflows/g6-3-source-inventory.yml'
   pull_request:
@@ -69,6 +73,9 @@ on:
       - 'decision/audit_g6_3_wp3_allocation_stress.py'
       - 'decision/g6_3_wp3_exit_sip.py'
       - 'decision/audit_g6_3_wp3_exit_sip.py'
+      - 'decision/audit_g6_3_wp4_shortlist.py'
+      - 'decision/2036_DECISION_MEMO.md'
+      - 'decision/decision_summary.json'
       - 'decision/after_tax_event_ledger.py'
       - 'decision/capital_gain_loss_schedule.py'
       - 'decision/g6_2_full_horizon_bridge.py'
@@ -88,6 +95,7 @@ on:
       - 'research/g6_3/2026-11-27-wp2-dated/**'
       - 'research/g6_3/2026-11-27-wp3-allocation-stress/**'
       - 'research/g6_3/2026-11-28-wp3-exit-sip/**'
+      - 'research/g6_3/2026-11-28-wp4-shortlist/**'
       - 'docs/G6_3_SOURCE_COVERAGE_AUDIT.md'
       - '.github/workflows/g6-3-source-inventory.yml'
 permissions:
@@ -144,3 +152,5 @@ jobs:
         run: |
           python decision/g6_3_wp3_exit_sip.py --check
           python decision/audit_g6_3_wp3_exit_sip.py
+      - name: Reconcile the conditional WP4 shortlist
+        run: python decision/audit_g6_3_wp4_shortlist.py --check
